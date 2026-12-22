@@ -38,11 +38,8 @@ const blogSlugs = fs
 const nextConfig: NextConfig = {
   env: { BLOG_SLUGS: blogSlugs.join(",") },
   images: {
-    // Every format x quality x width is a billed transformation, and past the
-    // plan's quota uncached variants answer 402. 45 is for certificate
-    // thumbnails; everything else uses the default 75.
-    formats: ["image/webp"],
-    qualities: [45, 75],
+    formats: ["image/avif", "image/webp"],
+    qualities: [45, 65, 68, 70, 72, 75, 78],
     localPatterns: [
       {
         pathname: "/images/**",

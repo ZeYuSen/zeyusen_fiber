@@ -79,6 +79,7 @@ export function CategoryPage({
                   src={category.image}
                   alt={category.name}
                   fill
+                  quality={75}
                   sizes="(max-width: 1024px) 100vw, 55vw"
                   className="object-cover"
                 />
@@ -109,6 +110,7 @@ export function CategoryPage({
                     src={product.images[0]}
                     alt={product.name}
                     fill
+                    quality={68}
                     sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
                     className="object-cover transition-transform duration-700 ease-out group-hover:scale-[1.02]"
                   />

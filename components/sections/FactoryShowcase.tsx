@@ -175,6 +175,7 @@ export function FactoryShowcase() {
                       src={img.src}
                       alt={img.alt}
                       fill
+                      quality={70}
                       className="fx-grade object-cover"
                       sizes={!pinned && i === 0 ? "(max-width: 640px) 100vw, 33vw" : "(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 28vw"}
                     />

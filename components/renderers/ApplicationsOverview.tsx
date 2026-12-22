@@ -96,6 +96,7 @@ export function ApplicationsOverview({
                   src={divisionImages[group.material]}
                   alt=""
                   fill
+                  quality={60}
                   sizes="(min-width: 1024px) 480px, 50vw"
                   className={`fx-grade object-cover transition-[opacity,transform] duration-700 group-hover:scale-[1.03] ${
                     isActive ? "opacity-70" : "opacity-25 group-hover:opacity-50"
@@ -168,6 +169,7 @@ export function ApplicationsOverview({
                       src={getApplicationCardImage(application.slug, selectedMaterial)}
                       alt={`${application.title} — ${copy.imageNote}`}
                       fill
+                      quality={72}
                       sizes="(min-width: 640px) 50vw, 100vw"
                       className="fx-grade object-cover transition-transform duration-[1200ms] ease-out group-hover:scale-[1.03]"
                     />

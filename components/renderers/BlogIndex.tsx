@@ -262,7 +262,7 @@ export function BlogIndex({
                 <Link key={post.slug} href={localizedHref("blog-post", locale, { slug: post.slug })} className="group block">
                   <article className="h-full overflow-hidden bg-neutral-50 border border-neutral-100 rounded-xl hover:border-neutral-200 transition-colors cursor-pointer">
                     <div className="relative h-44 bg-neutral-100 overflow-hidden">
-                      <Image src={post.image} alt={post.title} fill
+                      <Image src={post.image} alt={post.title} fill quality={70}
                         sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
                         className="object-cover group-hover:scale-105 transition-transform duration-500" />
                     </div>

@@ -37,6 +37,7 @@ export function PageMediaHero({
         fill
         preload
         sizes="100vw"
+        quality={78}
         className="object-cover fx-kenburns"
         style={{ objectPosition }}
       />
