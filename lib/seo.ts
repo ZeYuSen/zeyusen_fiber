@@ -31,6 +31,10 @@ export function siteNameFor(locale: Locale) {
   return locale === "zh" ? siteConfig.zhName : siteConfig.name;
 }
 
+// Search results cut titles off around here; longer ones drop the brand suffix
+// so the descriptive part survives.
+const MAX_TITLE_LENGTH = 60;
+
 // Locale-aware page metadata. `path` is the current locale's full localized
 // path (with language prefix). `alternates` maps every locale to its localized
 // path so we can emit a complete, bidirectional hreflang set + x-default.
@@ -71,7 +75,10 @@ export function createPageMetadata({
     : { url: imageUrl, alt: `${siteName} - ${title}` };
 
   return {
-    title: absoluteTitle ? { absolute: title } : title,
+    title:
+      absoluteTitle || `${title} | ${siteName}`.length > MAX_TITLE_LENGTH
+        ? { absolute: title }
+        : title,
     description,
     alternates: {
       canonical: url,

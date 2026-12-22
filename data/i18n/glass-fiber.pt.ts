@@ -5,11 +5,13 @@ export const glassFiberPt: DivisionTranslations = {
     "name": "Manta de Fibra de Vidro (Véu de Superfície)",
         "seoTitle": "Fabricante de Mantas de Fibra de Vidro",
     "description": "Mantas de fibra de vidro fabricadas por processo úmido, com propriedades de retardância ao fogo, anticorrosão, resistência a trincas, impermeabilidade e permeabilidade ao ar.",
+    "seoDescription": "Mantas de fibra de vidro por via úmida, com retardância ao fogo, resistência à corrosão e a trincas e permeabilidade ao ar.",
     "products": {
       "surface-tissue": {
         "name": "Manta de Superfície de Fibra de Vidro",
         "seoTitle": "Fabricante de Manta de Superfície para FRP",
         "description": "Véu de superfície com distribuição uniforme de fibras, superfície lisa e rápida penetração de resina. Disponível nas séries de enrolamento e laminação manual para produtos FRP.",
+        "seoDescription": "Véu de superfície de fibra de vidro uniforme e liso, com rápida penetração de resina, nas séries de enrolamento e laminação manual.",
         "features": [
           "Distribuição uniforme de fibras",
           "Rápida penetração de resina",
@@ -38,6 +40,7 @@ export const glassFiberPt: DivisionTranslations = {
         "name": "Véu de Fibra de Vidro Preto",
         "seoTitle": "Fabricante de Véu de Fibra de Vidro Preto",
         "description": "Véu de fibra de vidro preto com retardância à chama, propriedades antibacterianas e absorção acústica. Usado em barreiras acústicas, isolamento HVAC e painéis de teto.",
+        "seoDescription": "Véu preto de fibra de vidro com retardância à chama e absorção acústica para barreiras acústicas, isolamento HVAC e painéis de teto.",
         "features": [
           "Retardante de chama",
           "Antibacteriano e resistente a mofo",
@@ -94,6 +97,7 @@ export const glassFiberPt: DivisionTranslations = {
         "name": "Papel Substrato para Rotor Dessecante",
         "seoTitle": "Fabricante de Papel Substrato para Rotor Dessecante",
         "description": "Papel de fibra de vidro por via úmida para as camadas planas e corrugadas de núcleos de rotores dessecantes. Gramatura, espessura, largura, ligante e conversão são confirmados para cada projeto.",
+        "seoDescription": "Papel de fibra de vidro por via úmida para as camadas planas e corrugadas de rotores dessecantes, especificado conforme cada projeto.",
         "features": [
           "Substrato de fibra de vidro para núcleos dessecantes",
           "Material em rolo para testes de corrugação e conformação",
@@ -122,6 +126,7 @@ export const glassFiberPt: DivisionTranslations = {
         "name": "Manta de Fibra de Vidro para Telhado",
         "seoTitle": "Fabricante de Manta de Fibra de Vidro para Telhado",
         "description": "Manta de fibra de vidro para telhado utilizada como material de reforço em membranas impermeabilizantes e sistemas de cobertura. Compatível com aplicações de betume e asfalto.",
+        "seoDescription": "Manta de fibra de vidro para telhado, 30-100 g/m², como reforço de membranas impermeabilizantes. Compatível com betume e asfalto.",
         "features": [
           "Boa resistência à tração",
           "Distribuição uniforme de fibras",
@@ -150,6 +155,7 @@ export const glassFiberPt: DivisionTranslations = {
         "name": "Manta de Fibra de Vidro para Revestimento de Parede",
         "seoTitle": "Fabricante de Manta para Revestimento de Parede",
         "description": "Manta de fibra de vidro projetada para aplicações de revestimento de parede, proporcionando acabamento de superfície liso e estabilidade dimensional para decoração de paredes internas.",
+        "seoDescription": "Manta de fibra de vidro para revestimento de parede: superfície lisa e estabilidade dimensional para decoração de interiores.",
         "features": [
           "Superfície lisa",
           "Estabilidade dimensional",
@@ -206,6 +212,7 @@ export const glassFiberPt: DivisionTranslations = {
         "name": "Separador de Bateria de Fibra de Vidro",
         "seoTitle": "Fabricante de Separador de Bateria de Fibra de Vidro",
         "description": "Separador de fibra de vidro utilizado em baterias AGM/chumbo-ácido como material separador entre as placas positiva e negativa, proporcionando absorção de eletrólito e condutividade iônica.",
+        "seoDescription": "Separador de fibra de vidro para baterias AGM e de chumbo-ácido, com absorção de eletrólito e condutividade iônica entre placas.",
         "features": [
           "Alta porosidade para absorção de eletrólito",
           "Resistência química a ambientes ácidos",
@@ -235,6 +242,7 @@ export const glassFiberPt: DivisionTranslations = {
   "fiberglass-cloth": {
     "name": "Tecido de Fibra de Vidro",
     "description": "Tecidos de fibra de vidro tecidos para laminação manual, energia eólica, FRP e aplicações em placas eletrônicas. Disponível em tecido plano, sarja, unidirecional e multiaxial.",
+    "seoDescription": "Tecidos de fibra de vidro plano, sarja, unidirecional e multiaxial para laminação manual, energia eólica, FRP e placas eletrônicas.",
     "products": {
       "plain-weave": {
         "name": "Tecido de Fibra de Vidro Trama Plana",
@@ -320,6 +328,7 @@ export const glassFiberPt: DivisionTranslations = {
       "unidirectional": {
         "name": "Tecido de Fibra de Vidro Unidirecional",
         "description": "Tecido de fibra de vidro unidirecional 275g/m² com fibras alinhadas em uma direção para máxima resistência ao longo do eixo principal de carga. Utilizado em energia eólica e FRP.",
+        "seoDescription": "Tecido unidirecional de fibra de vidro de 275 g/m² com máxima resistência no eixo principal de carga, para energia eólica e FRP.",
         "features": [
           "Alinhamento unidirecional de fibras",
           "Máxima resistência em eixo único",
@@ -346,6 +355,7 @@ export const glassFiberPt: DivisionTranslations = {
       "multiaxial": {
         "name": "Tecido Multiaxial de Fibra de Vidro",
         "description": "Tecido multiaxial de fibra de vidro 300g/m² (±45°) para carenagens de nacele de turbinas eólicas. Construção grau A sem álcalis para aplicações estruturais exigentes.",
+        "seoDescription": "Tecido multiaxial de fibra de vidro (±45°) de 300 g/m², sem álcalis, grau A, para carenagens de nacele de turbinas eólicas.",
         "features": [
           "Orientação biaxial ±45°",
           "Grau A sem álcalis",
@@ -371,7 +381,9 @@ export const glassFiberPt: DivisionTranslations = {
       },
       "woven-roving": {
         "name": "Woven Roving",
+        "seoTitle": "Woven Roving de Fibra de Vidro 400 g/m²",
         "description": "Woven roving 400g/m² para aplicações FRP de uso intensivo. Fornece alto teor de fibra de vidro e excelentes propriedades mecânicas para construção de laminados espessos.",
+        "seoDescription": "Woven roving de fibra de vidro de 400 g/m² com alto teor de vidro para laminados espessos e aplicações FRP de uso intensivo.",
         "features": [
           "Uso intensivo 400g/m²",
           "Alto teor de fibra de vidro",
@@ -400,10 +412,12 @@ export const glassFiberPt: DivisionTranslations = {
   "composite-mat": {
     "name": "Manta Composta de Fibra de Vidro",
     "description": "Mantas compostas costuradas multicamadas para pás de turbinas eólicas, carenagens de nacele, ferrovias de alta velocidade e outras aplicações estruturais de alto desempenho.",
+    "seoDescription": "Mantas compostas costuradas multicamadas para pás de turbinas eólicas, carenagens de nacele e ferrovias de alta velocidade.",
     "products": {
       "biaxial-45": {
         "name": "Manta Costurada Biaxial ±45°",
         "description": "Manta composta costurada biaxial 900g/m² com orientação de fibra ±45°. Projetada para carenagens de nacele de turbinas eólicas que requerem alta resistência ao cisalhamento.",
+        "seoDescription": "Manta costurada biaxial de 900 g/m² com orientação ±45° para carenagens de nacele que requerem alta resistência ao cisalhamento.",
         "features": [
           "Orientação biaxial ±45°",
           "Gramatura 900g/m²",
@@ -429,6 +443,7 @@ export const glassFiberPt: DivisionTranslations = {
       "biaxial-0-90": {
         "name": "Manta Costurada Biaxial 0°/90°",
         "description": "Manta composta costurada biaxial 900g/m² com orientação de fibra 0°/90°. Fornece resistência equilibrada nas direções de urdume e trama para aplicações de energia eólica.",
+        "seoDescription": "Manta costurada biaxial de 900 g/m² com orientação 0°/90° e resistência equilibrada em urdume e trama para energia eólica.",
         "features": [
           "Orientação biaxial 0°/90°",
           "Resistência bidirecional equilibrada",
@@ -480,6 +495,7 @@ export const glassFiberPt: DivisionTranslations = {
       "grid-stitched": {
         "name": "Manta Composta Costurada em Grade",
         "description": "Manta composta costurada em grade 1050g/m² para carenagens de nacele de turbinas eólicas. O padrão em grade proporciona excelente fluxo de resina e propriedades mecânicas.",
+        "seoDescription": "Manta composta costurada em grade de 1050 g/m² com excelente fluxo de resina para carenagens de nacele de turbinas eólicas.",
         "features": [
           "Estrutura em padrão de grade",
           "Excelente fluxo de resina",
@@ -505,6 +521,7 @@ export const glassFiberPt: DivisionTranslations = {
       "unidirectional-450": {
         "name": "Manta Costurada Unidirecional 450g",
         "description": "Manta composta costurada unidirecional 450g/m² projetada para processos de pultrusão em energia eólica. Fornece máxima resistência na direção principal de carga.",
+        "seoDescription": "Manta costurada unidirecional de 450 g/m² para pultrusão em energia eólica, com máxima resistência na direção de carga.",
         "features": [
           "Alinhamento unidirecional de fibras",
           "Otimizada para pultrusão",
@@ -530,6 +547,7 @@ export const glassFiberPt: DivisionTranslations = {
       "pp-core": {
         "name": "Manta Sanduíche com Núcleo PP",
         "description": "Manta sanduíche com núcleo PP 860g/m² (380+180+300) projetada para aplicações ferroviárias de alta velocidade. A estrutura de três camadas oferece resistência leve e isolamento térmico.",
+        "seoDescription": "Manta sanduíche com núcleo PP de 860 g/m² (380+180+300) para ferrovias de alta velocidade: leve e com isolamento térmico.",
         "features": [
           "Estrutura sanduíche de três camadas",
           "Núcleo PP para leveza",
@@ -556,6 +574,7 @@ export const glassFiberPt: DivisionTranslations = {
       "mesh-composite": {
         "name": "Manta Composta em Malha",
         "description": "Manta composta em malha personalizável com estrutura de grade aberta para maior penetração de resina e intertravamento mecânico. Versátil para diversas aplicações em compósitos.",
+        "seoDescription": "Manta composta em malha personalizável, com grade aberta que melhora a penetração de resina e o intertravamento mecânico.",
         "features": [
           "Estrutura de malha aberta",
           "Maior penetração de resina",
@@ -583,6 +602,7 @@ export const glassFiberPt: DivisionTranslations = {
       "knitted-mat": {
         "name": "Manta Tricotada e Costurada",
         "description": "Manta tricotada e costurada 300-450g/m² para aplicações de isolamento térmico. A construção com bordas costuradas proporciona flexibilidade e facilidade de manuseio.",
+        "seoDescription": "Manta tricotada e costurada de 300-450 g/m² para isolamento térmico, com bordas costuradas que dão flexibilidade e fácil manuseio.",
         "features": [
           "Construção com bordas costuradas",
           "Grau para isolamento térmico",
@@ -610,10 +630,13 @@ export const glassFiberPt: DivisionTranslations = {
   },
   "chopped-strand-mat": {
     "name": "Manta de Fios Cortados",
+    "seoTitle": "Manta de Fios Cortados de Fibra de Vidro (CSM)",
     "description": "Manta de fios cortados de fibra de vidro com distribuição aleatória de fibras para laminação manual, moldagem aberta, automotivo, náutico e laminados para construção civil.",
+    "seoDescription": "Manta de fios cortados de fibra de vidro para laminação manual, moldagem aberta, uso automotivo, náutico e construção civil.",
     "products": {
       "chopped-strand-mat": {
         "name": "Manta de Fios Cortados",
+        "seoTitle": "Manta de Fios Cortados para Laminação Manual",
         "description": "Manta de fios cortados padrão com distribuição aleatória de fibras para laminação manual, moldagem aberta e produção geral de laminados de fibra de vidro.",
         "features": [
           "Distribuição aleatória de fibras",
@@ -648,6 +671,7 @@ export const glassFiberPt: DivisionTranslations = {
       "basalt-mat": {
         "name": "Manta de Fibra de Basalto",
         "description": "Manta de fibra de basalto 30g/m² com excelente resistência a altas temperaturas e estabilidade química. Fibra de origem vulcânica natural para ambientes exigentes.",
+        "seoDescription": "Manta de fibra de basalto de 30 g/m² com resistência a altas temperaturas e estabilidade química para ambientes exigentes.",
         "features": [
           "Fibra de rocha vulcânica natural",
           "Alta resistência à temperatura",

@@ -10,6 +10,7 @@ export const glassFiberEs: DivisionTranslations = {
         "name": "Velo de Superficie de Fibra de Vidrio",
         "seoTitle": "Fabricante de Velo de Superficie para FRP",
         "description": "Velo de superficie con distribución uniforme de fibra, superficie lisa y rápida penetración de resina. Disponible en series para bobinado y laminado manual para productos de FRP.",
+        "seoDescription": "Velo de superficie de fibra de vidrio uniforme y liso, con rápida penetración de resina, en series para bobinado y laminado manual de FRP.",
         "features": [
           "Distribución uniforme de fibra",
           "Rápida penetración de resina",
@@ -38,6 +39,7 @@ export const glassFiberEs: DivisionTranslations = {
         "name": "Velo Negro de Fibra de Vidrio",
         "seoTitle": "Fabricante de Velo Negro de Fibra de Vidrio",
         "description": "Velo de fibra de vidrio negro con ignifugación, propiedades antibacterianas y absorción acústica. Utilizado para barreras acústicas, aislamiento HVAC y paneles de techo.",
+        "seoDescription": "Velo negro de fibra de vidrio ignífugo y fonoabsorbente para barreras acústicas, aislamiento HVAC y paneles de techo.",
         "features": [
           "Ignífugo",
           "Antibacteriano y resistente al moho",
@@ -94,6 +96,7 @@ export const glassFiberEs: DivisionTranslations = {
         "name": "Papel Sustrato para Rotor Desecante",
         "seoTitle": "Fabricante de Papel Sustrato para Rotor Desecante",
         "description": "Papel de fibra de vidrio por vía húmeda para las capas planas y corrugadas de núcleos de rotores desecantes. El gramaje, espesor, ancho, ligante y conversión se confirman para cada proyecto.",
+        "seoDescription": "Papel de fibra de vidrio por vía húmeda para las capas planas y corrugadas de rotores desecantes, especificado según cada proyecto.",
         "features": [
           "Sustrato de fibra de vidrio para núcleos desecantes",
           "Material en rollo para pruebas de corrugado y formado",
@@ -122,6 +125,7 @@ export const glassFiberEs: DivisionTranslations = {
         "name": "Velo de Fibra de Vidrio para Cubiertas",
         "seoTitle": "Fabricante de Velo de Fibra de Vidrio para Cubiertas",
         "description": "Velo de fibra de vidrio para cubiertas utilizado como material de refuerzo en membranas impermeabilizantes y sistemas de techado. Compatible con aplicaciones de betún y asfalto.",
+        "seoDescription": "Velo de fibra de vidrio para cubiertas, 30-100 g/m², como refuerzo de membranas impermeabilizantes. Compatible con betún y asfalto.",
         "features": [
           "Buena resistencia a la tracción",
           "Distribución uniforme de fibra",
@@ -150,6 +154,7 @@ export const glassFiberEs: DivisionTranslations = {
         "name": "Velo de Fibra de Vidrio para Revestimiento de Paredes",
         "seoTitle": "Fabricante de Velo para Revestimiento de Paredes",
         "description": "Velo de fibra de vidrio diseñado para aplicaciones de revestimiento de paredes, que proporciona un acabado de superficie liso y estabilidad dimensional para la decoración de paredes interiores.",
+        "seoDescription": "Velo de fibra de vidrio para revestimiento de paredes: acabado liso y estabilidad dimensional para la decoración de interiores.",
         "features": [
           "Superficie lisa",
           "Estabilidad dimensional",
@@ -178,6 +183,7 @@ export const glassFiberEs: DivisionTranslations = {
         "name": "Velo de Fibra de Vidrio para Envoltura de Tuberías",
         "seoTitle": "Fabricante de Velo para Envoltura de Tuberías FRP",
         "description": "Velo de fibra de vidrio diseñado específicamente para aplicaciones de envoltura de tuberías, que proporciona aislamiento y protección para tuberías en entornos industriales.",
+        "seoDescription": "Velo de fibra de vidrio para envoltura de tuberías, con aislamiento y protección en entornos industriales.",
         "features": [
           "Buena conformabilidad de envoltura",
           "Propiedades de aislamiento térmico",
@@ -206,6 +212,7 @@ export const glassFiberEs: DivisionTranslations = {
         "name": "Separador de Batería de Fibra de Vidrio",
         "seoTitle": "Fabricante de Separador de Batería de Fibra de Vidrio",
         "description": "Separador de fibra de vidrio utilizado en baterías AGM/plomo-ácido como material separador entre placas positivas y negativas, que proporciona absorción de electrolito y conductividad iónica.",
+        "seoDescription": "Separador de fibra de vidrio para baterías AGM y de plomo-ácido, con absorción de electrolito y conductividad iónica entre placas.",
         "features": [
           "Alta porosidad para la absorción de electrolito",
           "Resistencia química a entornos ácidos",
@@ -235,6 +242,7 @@ export const glassFiberEs: DivisionTranslations = {
   "fiberglass-cloth": {
     "name": "Tejido de Fibra de Vidrio",
     "description": "Tejidos de fibra de vidrio para laminado manual, energía eólica, FRP y aplicaciones de placas electrónicas. Disponibles en tejidos plano, sarga, unidireccional y multiaxial.",
+    "seoDescription": "Tejidos de fibra de vidrio plano, sarga, unidireccional y multiaxial para laminado manual, energía eólica, FRP y placas electrónicas.",
     "products": {
       "plain-weave": {
         "name": "Tejido Plano de Fibra de Vidrio",
@@ -320,6 +328,7 @@ export const glassFiberEs: DivisionTranslations = {
       "unidirectional": {
         "name": "Tejido Unidireccional de Fibra de Vidrio",
         "description": "Tejido unidireccional de fibra de vidrio de 275g/m² con fibras alineadas en una dirección para máxima resistencia a lo largo de la trayectoria de carga principal. Utilizado en energía eólica y FRP.",
+        "seoDescription": "Tejido unidireccional de fibra de vidrio de 275 g/m² con máxima resistencia en la dirección de carga, para energía eólica y FRP.",
         "features": [
           "Alineación unidireccional de fibra",
           "Máxima resistencia en un solo eje",
@@ -346,6 +355,7 @@ export const glassFiberEs: DivisionTranslations = {
       "multiaxial": {
         "name": "Tejido Multiaxial de Fibra de Vidrio",
         "description": "Tejido multiaxial (±45°) de fibra de vidrio de 300g/m² para cubiertas de góndola de turbinas eólicas. Construcción sin álcali de grado A para aplicaciones estructurales exigentes.",
+        "seoDescription": "Tejido multiaxial de fibra de vidrio (±45°) de 300 g/m², sin álcali, grado A, para cubiertas de góndola de turbinas eólicas.",
         "features": [
           "Orientación biaxial ±45°",
           "Sin álcali de grado A",
@@ -371,7 +381,9 @@ export const glassFiberEs: DivisionTranslations = {
       },
       "woven-roving": {
         "name": "Woven Roving",
+        "seoTitle": "Woven Roving de Fibra de Vidrio 400 g/m²",
         "description": "Woven roving de 400g/m² para aplicaciones de FRP de alta resistencia. Proporciona alto contenido de vidrio y excelentes propiedades mecánicas para la construcción de laminados gruesos.",
+        "seoDescription": "Woven roving de fibra de vidrio de 400 g/m² con alto contenido de vidrio para laminados gruesos y FRP de alta resistencia.",
         "features": [
           "Alta resistencia 400g/m²",
           "Alto contenido de vidrio",
@@ -400,10 +412,12 @@ export const glassFiberEs: DivisionTranslations = {
   "composite-mat": {
     "name": "Estera Compuesta de Fibra de Vidrio",
     "description": "Esteras compuestas cosidas multicapa para palas de turbinas eólicas, cubiertas de góndola, ferrocarril de alta velocidad y otras aplicaciones estructurales de alto rendimiento.",
+    "seoDescription": "Esteras compuestas cosidas multicapa para palas de turbinas eólicas, cubiertas de góndola y ferrocarril de alta velocidad.",
     "products": {
       "biaxial-45": {
         "name": "Estera Cosida Biaxial ±45°",
         "description": "Estera compuesta cosida biaxial de 900g/m² con orientación de fibra ±45°. Diseñada para cubiertas de góndola de turbinas eólicas que requieren alta resistencia al cizallamiento.",
+        "seoDescription": "Estera cosida biaxial de 900 g/m² con orientación ±45° para cubiertas de góndola que requieren alta resistencia al cizallamiento.",
         "features": [
           "Orientación biaxial ±45°",
           "Peso de 900g/m²",
@@ -429,6 +443,7 @@ export const glassFiberEs: DivisionTranslations = {
       "biaxial-0-90": {
         "name": "Estera Cosida Biaxial 0°/90°",
         "description": "Estera compuesta cosida biaxial de 900g/m² con orientación de fibra 0°/90°. Proporciona resistencia equilibrada en las direcciones de urdimbre y trama para aplicaciones de energía eólica.",
+        "seoDescription": "Estera cosida biaxial de 900 g/m² con orientación 0°/90° y resistencia equilibrada en urdimbre y trama para energía eólica.",
         "features": [
           "Orientación biaxial 0°/90°",
           "Resistencia bidireccional equilibrada",
@@ -454,6 +469,7 @@ export const glassFiberEs: DivisionTranslations = {
       "multiaxial-1200": {
         "name": "Estera Cosida Multiaxial 1200g",
         "description": "Estera compuesta cosida multiaxial de 1200g/m² con orientación ±45°/0°/90°. Grado de energía eólica de alta resistencia para aplicaciones de palas de turbina y góndola.",
+        "seoDescription": "Estera cosida multiaxial de 1200 g/m² con orientación ±45°/0°/90° para palas de turbina y góndolas de energía eólica.",
         "features": [
           "Multieje ±45°/0°/90°",
           "Alta resistencia 1200g/m²",
@@ -480,6 +496,7 @@ export const glassFiberEs: DivisionTranslations = {
       "grid-stitched": {
         "name": "Estera Compuesta Cosida en Cuadrícula",
         "description": "Estera compuesta cosida en cuadrícula de 1050g/m² para cubiertas de góndola de turbinas eólicas. El patrón de cuadrícula proporciona un excelente flujo de resina y propiedades mecánicas.",
+        "seoDescription": "Estera compuesta cosida en cuadrícula de 1050 g/m² con excelente flujo de resina para cubiertas de góndola de turbinas eólicas.",
         "features": [
           "Estructura de patrón en cuadrícula",
           "Excelente flujo de resina",
@@ -505,6 +522,7 @@ export const glassFiberEs: DivisionTranslations = {
       "unidirectional-450": {
         "name": "Estera Cosida Unidireccional 450g",
         "description": "Estera compuesta cosida unidireccional de 450g/m² diseñada para procesos de pultrusión de energía eólica. Proporciona máxima resistencia a lo largo de la dirección de carga principal.",
+        "seoDescription": "Estera cosida unidireccional de 450 g/m² para pultrusión en energía eólica, con máxima resistencia en la dirección de carga.",
         "features": [
           "Alineación unidireccional de fibra",
           "Optimizada para pultrusión",
@@ -530,6 +548,7 @@ export const glassFiberEs: DivisionTranslations = {
       "pp-core": {
         "name": "Estera Sándwich con Núcleo de PP",
         "description": "Estera sándwich con núcleo de PP de 860g/m² (380+180+300) diseñada para aplicaciones de ferrocarril de alta velocidad. La estructura de tres capas proporciona resistencia ligera y aislamiento térmico.",
+        "seoDescription": "Estera sándwich con núcleo de PP de 860 g/m² (380+180+300) para ferrocarril de alta velocidad: ligera y con aislamiento térmico.",
         "features": [
           "Estructura sándwich de tres capas",
           "Núcleo de PP para ligereza",
@@ -556,6 +575,7 @@ export const glassFiberEs: DivisionTranslations = {
       "mesh-composite": {
         "name": "Estera Compuesta de Malla",
         "description": "Estera compuesta de malla personalizable con estructura de cuadrícula abierta para mejorar la penetración de resina y el enclavamiento mecánico. Versátil para diversas aplicaciones de compuestos.",
+        "seoDescription": "Estera compuesta de malla personalizable, con cuadrícula abierta que mejora la penetración de resina y el enclavamiento mecánico.",
         "features": [
           "Estructura de malla abierta",
           "Penetración de resina mejorada",
@@ -583,6 +603,7 @@ export const glassFiberEs: DivisionTranslations = {
       "knitted-mat": {
         "name": "Estera Cosida Tejida",
         "description": "Estera cosida tejida de 300-450g/m² para aplicaciones de aislamiento térmico. La construcción cosida en los bordes proporciona flexibilidad y facilidad de manejo.",
+        "seoDescription": "Estera cosida tejida de 300-450 g/m² para aislamiento térmico, con bordes cosidos que aportan flexibilidad y fácil manejo.",
         "features": [
           "Construcción cosida en los bordes",
           "Grado de aislamiento térmico",
@@ -610,10 +631,13 @@ export const glassFiberEs: DivisionTranslations = {
   },
   "chopped-strand-mat": {
     "name": "Mat de Hilos Cortados",
+    "seoTitle": "Mat de Hilos Cortados de Fibra de Vidrio (CSM)",
     "description": "Mat de hilos cortados de fibra de vidrio con distribución aleatoria de fibra para laminado manual, moldeo abierto, automoción, marina y laminados de construcción.",
+    "seoDescription": "Mat de hilos cortados de fibra de vidrio para laminado manual, moldeo abierto, automoción, marina y laminados de construcción.",
     "products": {
       "chopped-strand-mat": {
         "name": "Mat de Hilos Cortados",
+        "seoTitle": "Mat de Hilos Cortados para Laminado Manual",
         "description": "Mat de hilos cortados estándar con distribución aleatoria de fibra para laminado manual, moldeo abierto y producción general de laminados de fibra de vidrio.",
         "features": [
           "Distribución aleatoria de fibra",
@@ -644,10 +668,12 @@ export const glassFiberEs: DivisionTranslations = {
   "other-materials": {
     "name": "Otros Materiales de Fibra",
     "description": "Materiales de fibra especializados que incluyen esteras de basalto, fibra preoxidada, opciones de alta sílice y esteras agujeteadas para aplicaciones industriales exigentes.",
+    "seoDescription": "Fibras especiales para aplicaciones industriales exigentes: esteras de basalto, fibra preoxidada, alta sílice y esteras agujeteadas.",
     "products": {
       "basalt-mat": {
         "name": "Estera de Fibra de Basalto",
         "description": "Estera de fibra de basalto de 30g/m² con excelente resistencia a altas temperaturas y estabilidad química. Fibra de origen volcánico natural para entornos exigentes.",
+        "seoDescription": "Estera de fibra de basalto de 30 g/m² con resistencia a altas temperaturas y estabilidad química para entornos exigentes.",
         "features": [
           "Fibra de roca volcánica natural",
           "Resistente a altas temperaturas",

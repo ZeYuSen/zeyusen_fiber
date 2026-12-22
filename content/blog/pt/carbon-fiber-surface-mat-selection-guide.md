@@ -1,5 +1,6 @@
 ---
 title: "Guia de seleção de mantas de fibra de carbono: superfície, composta, agulhada e GDL"
+seoTitle: "Guia de seleção de mantas de fibra de carbono"
 description: "Compare a linha atual de mantas de fibra de carbono por gramatura de catálogo, estrutura, função e processo, do véu de 10 g/m² à manta agulhada de 350 g/m²."
 slug: "carbon-fiber-surface-mat-selection-guide"
 date: "2026-05-28"

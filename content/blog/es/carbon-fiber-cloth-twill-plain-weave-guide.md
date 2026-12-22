@@ -1,6 +1,6 @@
 ---
 title: "Tejido de Fibra de Carbono 200g: Guía Sarga vs Tafetán"
-description: "Compare el tejido de fibra de carbono en sarga y tafetán de 200g para compuestos automotrices, aeroespaciales e industriales, incluyendo drapeado, especificaciones T300 3K y compatibilidad con resinas."
+description: "Compare tejido de fibra de carbono en sarga y tafetán de 200g: drapeado, especificaciones T300 3K y compatibilidad con resinas para composites."
 slug: "carbon-fiber-cloth-twill-plain-weave-guide"
 date: "2026-05-28"
 tags: ["tejido de fibra de carbono", "tela de fibra de carbono", "sarga", "tafetán", "fibra de carbono 3K", "fibra de carbono tejida"]

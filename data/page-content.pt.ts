@@ -4,10 +4,10 @@ import type { PageContent } from "./page-content";
 export const pt: PageContent = {
   seo: {
     home: {
-      title: "ZeYuSen Fiber - Fabricante de Papel para Rotores Dessecantes, Mantas de Vidro e de Carbono",
+      title: "ZeYuSen Fiber | Papel para Rotores Dessecantes e Mantas",
       absoluteTitle: true,
       description:
-        "Fabricante de papel de fibra de vidro para rotores dessecantes e de zeólita, além de véus e mantas de fibra de vidro e mantas de carbono para compósitos e baterias.",
+        "Fabricante de papel de fibra de vidro para rotores dessecantes e de zeólita, além de véus de vidro e mantas de carbono para compósitos e baterias.",
     },
     about: {
       title: "Sobre Nossa Fabricação de Compósitos",
@@ -22,10 +22,10 @@ export const pt: PageContent = {
     contact: {
       title: "Entre em Contato com Nossa Equipe de Materiais Compósitos",
       description:
-        "Entre em contato com a ZeYuSen Fiber para consultas de produtos, amostras, orçamentos, suporte técnico e soluções sob medida de fibra de carbono ou fibra de vidro.",
+        "Fale com a ZeYuSen Fiber sobre produtos, amostras, orçamentos, suporte técnico e soluções sob medida de fibra de carbono ou de vidro.",
     },
     "blog-index": {
-      title: "Guias de Mantas de Carbono, Fibra de Vidro e Papel para Rotores",
+      title: "Guias de Mantas de Carbono, Vidro e Papel para Rotores",
       description:
         "Leia guias práticos sobre mantas de carbono, véus de fibra de vidro, papel para rotores dessecantes, seleção e aplicações industriais.",
     },
@@ -40,7 +40,7 @@ export const pt: PageContent = {
         "Compare mantas de carbono de superfície, condutivas, compostas, agulhadas e para GDL com dados técnicos.",
     },
     "glass-fiber": {
-      title: "Fabricante de Mantas de Vidro e Papel para Rotores Dessecantes",
+      title: "Fabricante de Mantas de Vidro e Papel para Rotores",
       description:
         "Adquira mantas e véus de fibra de vidro para superfície, coberturas, paredes, tubulações e baterias, além de papel para rotores dessecantes.",
     },

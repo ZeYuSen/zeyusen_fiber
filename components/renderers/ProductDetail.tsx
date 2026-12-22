@@ -79,7 +79,7 @@ export function ProductDetail({
         ) : null}
         <div className="flex flex-col gap-3 sm:flex-row">
           <Link
-            href={localizedHref("contact", locale)}
+            href={`${localizedHref("contact", locale)}?product=${division}/${category.slug}/${product.slug}`}
             className="inline-flex items-center justify-center rounded-full bg-accent-500 px-7 py-3.5 text-sm font-semibold text-white transition-colors hover:bg-accent-600"
           >
             {dict.actions.sendInquiry}

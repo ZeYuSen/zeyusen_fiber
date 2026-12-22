@@ -1,3 +1,5 @@
+import fs from "node:fs";
+import path from "node:path";
 import type { NextConfig } from "next";
 
 const isDev = process.env.NODE_ENV === "development";
@@ -26,10 +28,21 @@ const securityHeaders = [
   },
 ];
 
+// Article slugs live on disk, which proxy.ts cannot read once deployed, so the
+// list is inlined at build time (restart `next dev` after adding an article).
+const blogSlugs = fs
+  .readdirSync(path.join(process.cwd(), "content", "blog", "en"))
+  .filter((fileName) => fileName.endsWith(".md"))
+  .map((fileName) => fileName.replace(/\.md$/, ""));
+
 const nextConfig: NextConfig = {
+  env: { BLOG_SLUGS: blogSlugs.join(",") },
   images: {
-    formats: ["image/avif", "image/webp"],
-    qualities: [45, 65, 68, 70, 72, 75, 78],
+    // Every format x quality x width is a billed transformation, and past the
+    // plan's quota uncached variants answer 402. 45 is for certificate
+    // thumbnails; everything else uses the default 75.
+    formats: ["image/webp"],
+    qualities: [45, 75],
     localPatterns: [
       {
         pathname: "/images/**",

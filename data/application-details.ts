@@ -218,7 +218,7 @@ export const glassApplicationDetails: Record<string, ApplicationDetail> = {
   "desiccant-rotors": {
     title: "Desiccant & Zeolite Rotors",
     metaTitle: "Glass Fiber Paper for Desiccant & Zeolite Rotors | ZeYuSen Fiber",
-    metaDescription: "Wet-laid glass fiber forming paper for silica gel desiccant rotors and zeolite / molecular sieve rotors used in industrial dehumidification, dry rooms and VOC concentration.",
+    metaDescription: "Wet-laid glass fiber paper for silica gel and zeolite / molecular sieve rotors used in industrial dehumidification, dry rooms and VOC concentration.",
     headline: "The Substrate Inside Every Honeycomb Rotor",
     description: "Desiccant and zeolite rotors are built from flat and corrugated paper layers wound into a honeycomb, then loaded with silica gel, molecular sieve or zeolite. Our wet-laid glass fiber forming paper is the substrate rotor manufacturers corrugate, wind and impregnate into their own wheels.",
     challenge: "The rotor substrate has to survive corrugating and winding without cracking, accept the impregnation or coating chemistry, and stay stable through repeated adsorption and hot regeneration cycles. Because every rotor maker uses its own channel geometry, adsorbent and process, the paper has to be matched to that process rather than chosen from a generic data sheet.",

@@ -1,6 +1,6 @@
 ---
 title: "GSM to oz Converter and Fiberglass Fabric Weight Chart"
-description: "Free GSM to oz/yd² converter. 1 oz/yd² = 33.906 g/m², so 200 gsm = 5.9 oz, 6 oz ≈ 203 gsm and 400 gsm = 11.8 oz. Plus what fabric weight does and does not specify in an RFQ."
+description: "Free GSM to oz/yd² converter: 1 oz/yd² = 33.906 g/m², 200 gsm = 5.9 oz, 6 oz ≈ 203 gsm, 400 gsm = 11.8 oz. Plus what fabric weight does not tell you."
 slug: "fiberglass-fabric-weight-gsm-oz-conversion-guide"
 date: "2026-07-16"
 dateModified: "2026-10-17"

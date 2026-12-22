@@ -108,6 +108,9 @@ function redirectStrippingSegment(
 
 const allOldProductsSegments = new Set(Object.values(oldProductsSegments));
 
+// Inlined by next.config.ts.
+const blogSlugs = new Set((process.env.BLOG_SLUGS ?? "").split(","));
+
 // Vercel's router answers an unknown URL that contains non-ASCII segments (the
 // localized zh/ko paths) with a 500 instead of handing it to the catch-all
 // page, so such paths are checked here and unknown ones are rewritten to an
@@ -129,9 +132,10 @@ function isServableLocalizedPath(locale: Locale, rest: string[]): boolean {
       return isActiveApplication("carbon", params.slug);
     case "glass-application":
       return isActiveApplication("glass", params.slug);
+    case "blog-post":
+      return blogSlugs.has(params.slug);
     default:
-      // Blog slugs live on disk and cannot be checked here; everything else is
-      // a fixed page.
+      // Everything else is a fixed page.
       return true;
   }
 }

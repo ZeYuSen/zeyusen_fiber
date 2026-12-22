@@ -1,6 +1,6 @@
 ---
 title: "Guía de Tejido Multiaxial de Fibra de Vidrio (300-1200gsm)"
-description: "Selecciona tejido multiaxial de fibra de vidrio y esteras cosidas biaxiales para palas de aerogeneradores, cubiertas de góndola y composites estructurales con orientación de capas."
+description: "Selecciona tejido multiaxial de fibra de vidrio y esteras cosidas biaxiales para palas, cubiertas de góndola y composites estructurales."
 slug: "multiaxial-fiberglass-fabric-for-composites"
 date: "2026-05-28"
 tags: ["fibra de vidrio", "tejido multiaxial", "tejido sin rizado", "estera cosida biaxial", "energía eólica", "refuerzo estructural"]

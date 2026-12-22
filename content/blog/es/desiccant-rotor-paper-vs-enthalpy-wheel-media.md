@@ -1,6 +1,7 @@
 ---
 title: "Papel para rotor desecante y medio de rueda entálpica: qué está comprando"
-description: "Distinga una consulta sobre papel base para rotores desecantes, medio de recuperación de energía o una rueda de repuesto antes de evaluar materiales con el proveedor."
+seoTitle: "Papel para rotor desecante vs medio de rueda entálpica"
+description: "Distinga entre papel base para rotores desecantes, medio de recuperación de energía y rueda de repuesto antes de evaluar materiales con el proveedor."
 slug: "desiccant-rotor-paper-vs-enthalpy-wheel-media"
 date: "2026-09-12"
 dateModified: "2026-09-12"

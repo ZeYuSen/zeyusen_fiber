@@ -1,6 +1,6 @@
 ---
 title: "Sitio web oficial de Zeyusen: www.zysfiber.com"
-description: "www.zysfiber.com es el sitio web oficial de Jiangsu Zeyusen Carbon Fiber Technology Co., Ltd. (ZeYuSen Fiber, 泽宇森). Datos de la empresa, líneas de producto y cómo contactarnos."
+description: "www.zysfiber.com es el sitio oficial de Jiangsu Zeyusen Carbon Fiber Technology Co., Ltd. (ZeYuSen Fiber, 泽宇森): empresa, productos y contacto."
 slug: "zeyusen-official-website-zysfiber"
 date: "2026-10-15"
 dateModified: "2026-10-15"

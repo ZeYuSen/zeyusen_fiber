@@ -1,6 +1,7 @@
 ---
 title: "Hilo de fibra de carbono para composites: fibra cortada y polvo"
-description: "Compare hilo de fibra de carbono, fibra cortada y polvo para tejido, compuestos de moldeo, materiales resistentes al desgaste y aplicaciones de compuestos industriales."
+seoTitle: "Hilo de fibra de carbono, fibra cortada y polvo"
+description: "Compare hilo de fibra de carbono, fibra cortada y polvo para tejido, compuestos de moldeo, materiales antidesgaste y composites industriales."
 slug: "carbon-fiber-raw-materials-yarn-powder-chopped"
 date: "2026-05-28"
 tags: ["hilo de fibra de carbono", "fibra de carbono cortada", "polvo de fibra de carbono", "T300", "T700", "materias primas de fibra de carbono"]

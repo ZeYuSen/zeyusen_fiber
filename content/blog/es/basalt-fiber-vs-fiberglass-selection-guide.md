@@ -1,5 +1,6 @@
 ---
 title: "Fibra de basalto vs fibra de vidrio: guía práctica de selección"
+seoTitle: "Fibra de basalto vs fibra de vidrio: guía de selección"
 description: "Compare basalto y fibra de vidrio por formato, datos del proveedor, compatibilidad de resina, proceso, abastecimiento, validación y RFQ."
 slug: "basalt-fiber-vs-fiberglass-selection-guide"
 date: "2026-07-13"

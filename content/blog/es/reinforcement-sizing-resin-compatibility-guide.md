@@ -1,6 +1,7 @@
 ---
 title: "Ensimaje del refuerzo y compatibilidad con la resina: guía para compradores"
-description: "Por qué el ensimaje de la fibra de vidrio y los aglutinantes del mat de hebra cortada deben coincidir con su sistema de resina, cómo difieren el epoxi y el poliéster, y qué confirmar en una ficha técnica antes de comprar."
+seoTitle: "Ensimaje y compatibilidad con la resina: guía"
+description: "Por qué el ensimaje y los aglutinantes del mat deben coincidir con su resina, cómo difieren epoxi y poliéster, y qué confirmar en la ficha técnica."
 slug: "reinforcement-sizing-resin-compatibility-guide"
 date: "2026-07-16"
 dateModified: "2026-07-16"

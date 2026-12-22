@@ -1,6 +1,6 @@
 ---
 title: "Carbon Fiber vs Fiberglass: A Practical Selection Guide"
-description: "Compare carbon fiber and fiberglass by part requirements, manufacturing process, validation needs, and purchasing constraints before selecting a composite reinforcement."
+description: "Compare carbon fiber and fiberglass by part requirements, manufacturing process, validation needs and purchasing constraints before choosing."
 slug: "carbon-fiber-vs-fiberglass-selection-guide"
 date: "2026-07-12"
 dateModified: "2026-07-13"

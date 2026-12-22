@@ -40,8 +40,10 @@ function mergeProduct(base: Product, t?: ProductTranslation): Product {
     description: t.description ?? base.description,
     features: t.features ?? base.features,
     applications: t.applications ?? base.applications,
-    seoTitle: t.seoTitle ?? base.seoTitle,
-    seoDescription: t.seoDescription ?? base.seoDescription,
+    // No fallback to the English overrides: without its own, a locale uses its
+    // translated name and description.
+    seoTitle: t.seoTitle,
+    seoDescription: t.seoDescription,
     specs: base.specs.map((spec) => ({
       label: t.specLabels?.[spec.label] ?? spec.label,
       // Translate descriptive spec values; numeric values pass through.
@@ -59,8 +61,8 @@ export function mergeCategory(
     ...base,
     name: t.name ?? base.name,
     description: t.description ?? base.description,
-    seoTitle: t.seoTitle ?? base.seoTitle,
-    seoDescription: t.seoDescription ?? base.seoDescription,
+    seoTitle: t.seoTitle,
+    seoDescription: t.seoDescription,
     products: base.products.map((p) => mergeProduct(p, t.products?.[p.slug])),
   };
 }

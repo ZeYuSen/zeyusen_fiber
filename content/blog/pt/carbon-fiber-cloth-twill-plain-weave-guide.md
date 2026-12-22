@@ -1,6 +1,6 @@
 ---
 title: "Tecido de Fibra de Carbono 200g: Guia Sarja vs Tafetá"
-description: "Compare tecido de fibra de carbono sarja e tafetá de 200g para compósitos automotivos, aeroespaciais e industriais, incluindo drapeabilidade, especificações T300 3K e compatibilidade com resinas."
+description: "Compare tecido de fibra de carbono sarja e tafetá de 200g: drapeabilidade, especificações T300 3K e compatibilidade com resinas para compósitos."
 slug: "carbon-fiber-cloth-twill-plain-weave-guide"
 date: "2026-05-28"
 tags: ["tecido de fibra de carbono", "tecido carbono", "sarja", "tafetá", "fibra de carbono 3K", "carbono tecido"]

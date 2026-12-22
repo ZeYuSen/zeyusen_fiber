@@ -1,5 +1,6 @@
 ---
 title: "Desiccant Rotor Paper: Corrugation and Impregnation Trial Checklist"
+seoTitle: "Desiccant Rotor Paper: Corrugation Trial Checklist"
 description: "Plan a traceable desiccant rotor paper trial, from flat paper through corrugating, impregnation and honeycomb samples, with a reusable stage record."
 slug: "desiccant-rotor-paper-corrugation-trial-checklist"
 date: "2026-09-10"

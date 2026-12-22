@@ -3,7 +3,7 @@ import type { DivisionTranslations } from "./types";
 export const carbonFiberZh: DivisionTranslations = {
   "carbon-fiber-mat": {
     "name": "碳纤维毡",
-    "seoTitle": "碳纤维毡制造商",
+    "seoTitle": "碳纤维表面毡、复合毡与针刺毡系列",
     "description": "用于燃料电池、国防和工业领域的导电、耐热和耐腐蚀复合材料应用的高性能碳纤维毡。",
     "products": {
       "surface-mat-10g": {

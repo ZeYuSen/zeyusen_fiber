@@ -1,6 +1,6 @@
 ---
 title: "Guia de Fio, Fibra Picada e Pó de Fibra de Carbono"
-description: "Compare fio, fibra picada e pó de fibra de carbono para tecelagem, compostos de moldagem, materiais resistentes ao desgaste e aplicações de compósitos industriais."
+description: "Compare fio, fibra picada e pó de fibra de carbono para tecelagem, compostos de moldagem, materiais antidesgaste e compósitos industriais."
 slug: "carbon-fiber-raw-materials-yarn-powder-chopped"
 date: "2026-05-28"
 tags: ["fio de fibra de carbono", "fibra de carbono picada", "pó de fibra de carbono", "T300", "T700", "matérias-primas de fibra de carbono"]

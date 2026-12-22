@@ -3,7 +3,7 @@ import type { DivisionTranslations } from "./types";
 export const carbonFiberKo: DivisionTranslations = {
   "carbon-fiber-mat": {
     "name": "탄소섬유 매트",
-        "seoTitle": "탄소섬유 매트 제조업체",
+        "seoTitle": "탄소섬유 표면·복합·니들 매트 제품군",
     "description": "연료전지, 방위 및 산업 분야의 전도성, 내열성 및 부식에 민감한 복합재 응용을 위한 고성능 탄소섬유 매트.",
     "products": {
       "surface-mat-10g": {

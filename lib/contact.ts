@@ -10,12 +10,12 @@ export const contactInfo = {
   creditCode: "913206213549457066",
   neeq: { code: "873668", listingDate: "2022-05-18" },
   emails: ["zys@jsfiberglass.com"],
-  phones: ["+86-0513-81813680", "+86-18012885770"],
+  phones: ["+86-513-81813680", "+86-18012885770"],
   address:
-    "Group 10, Cuimu Village, Industrial Concentration Zone, Qutang Town, Haian County, Nantong City, Jiangsu Province, China",
+    "Group 10, Cuimu Village, Industrial Concentration Zone, Qutang Town, Haian City, Nantong, Jiangsu Province, China",
   structuredAddress: {
     streetAddress: "Group 10, Cuimu Village, Industrial Concentration Zone, Qutang Town",
-    addressLocality: "Haian County, Nantong City",
+    addressLocality: "Haian City, Nantong",
     addressRegion: "Jiangsu Province",
     postalCode: "226600",
     addressCountry: "CN",

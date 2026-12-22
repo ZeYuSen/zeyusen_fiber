@@ -1,6 +1,7 @@
 ---
 title: "Black Fiberglass Tissue for Acoustic Panels: Facing Approval Guide"
-description: "Specify black glass tissue as an acoustic panel facing, then connect the appearance sample, bonded construction and acoustic report before approving a material change."
+seoTitle: "Black Fiberglass Tissue for Acoustic Panel Facing"
+description: "Specify black glass tissue as an acoustic panel facing: link the appearance sample, bonded construction and acoustic report before approving a change."
 slug: "black-fiberglass-tissue-acoustic-panel-facing"
 date: "2026-09-12"
 dateModified: "2026-09-12"

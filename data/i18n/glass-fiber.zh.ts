@@ -610,10 +610,12 @@ export const glassFiberZh: DivisionTranslations = {
   },
   "chopped-strand-mat": {
     "name": "短切毡",
+    "seoTitle": "玻璃纤维短切毡（CSM）",
     "description": "纤维随机分布的玻璃纤维短切毡，适用于手糊成型、开模成型、汽车、船舶和建筑层压。",
     "products": {
       "chopped-strand-mat": {
         "name": "短切毡",
+        "seoTitle": "手糊成型用玻纤短切毡",
         "description": "纤维随机分布的标准短切毡，用于手糊成型、开模成型和通用玻璃纤维层压生产。",
         "features": [
           "纤维随机分布",

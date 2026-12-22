@@ -1,5 +1,6 @@
 ---
 title: "Fiberglass Surface Tissue: Selection & Corrosion Barrier Guide"
+seoTitle: "Fiberglass Surface Tissue & Corrosion Barrier Guide"
 description: "Choose fiberglass surface tissue by laminate role, glass type, areal weight, binder, resin, roll format, and a practical validation plan."
 slug: "fiberglass-surface-tissue-for-composite-finish"
 date: "2026-08-06"

@@ -1,6 +1,6 @@
 ---
 title: "Guía de Tejido Híbrido Carbono-Vidrio (30g-240gsm)"
-description: "Compara el tejido híbrido carbono-vidrio y la estera híbrida para energía eólica, automoción y composites industriales, incluyendo la selección de ratios y las compensaciones de coste."
+description: "Compara el tejido híbrido carbono-vidrio y la estera híbrida para energía eólica, automoción e industria: selección de ratios y coste."
 slug: "carbon-glass-hybrid-fabric-benefits"
 date: "2026-05-28"
 tags: ["fibra de carbono", "fibra de vidrio", "tejido híbrido", "tejido híbrido carbono-vidrio", "estera híbrida de composite", "energía eólica"]

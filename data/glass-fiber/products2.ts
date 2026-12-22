@@ -146,6 +146,8 @@ export const glassFiberCategories2: ProductCategory[] = [
       {
         slug: "pp-core",
         name: "PP Core Sandwich Mat",
+        seoDescription:
+          "860 g/m² (380+180+300) PP core sandwich mat for high-speed rail: a three-layer structure with lightweight strength and thermal insulation.",
         description:
           "860g/m² (380+180+300) PP core sandwich mat designed for high-speed rail applications. Three-layer structure provides lightweight strength and thermal insulation.",
         features: [
@@ -173,6 +175,8 @@ export const glassFiberCategories2: ProductCategory[] = [
       {
         slug: "mesh-composite",
         name: "Mesh Composite Mat",
+        seoDescription:
+          "Customizable mesh composite mat with an open grid structure for better resin penetration and mechanical interlocking in composites.",
         description:
           "Customizable mesh composite mat with open grid structure for enhanced resin penetration and mechanical interlocking. Versatile for various composite applications.",
         features: [
@@ -229,6 +233,7 @@ export const glassFiberCategories2: ProductCategory[] = [
   {
     slug: "chopped-strand-mat",
     name: "Chopped Strand Mat",
+    seoTitle: "Fiberglass Chopped Strand Mat (CSM)",
     description:
       "Glass fiber chopped strand mat with random fiber distribution for hand lay-up, open molding, automotive, marine, and construction laminates.",
     image: "/images/glass-fiber/04-chopped-strand-mat/300g-chopped-strand-mat-01.jpg",
@@ -236,6 +241,7 @@ export const glassFiberCategories2: ProductCategory[] = [
       {
         slug: "chopped-strand-mat",
         name: "Chopped Strand Mat",
+        seoTitle: "Chopped Strand Mat for Hand Lay-Up",
         description:
           "Standard chopped strand mat with random fiber distribution for hand lay-up, open molding, and general fiberglass laminate production.",
         features: [

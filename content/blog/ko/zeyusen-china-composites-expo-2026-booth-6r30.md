@@ -1,18 +1,18 @@
 ---
-title: "China Composites Expo 2026에서 Zeyusen을 만나보세요, 부스 6R30"
-description: "2026년 9월 1일부터 3일까지 상하이에서 열리는 China Composites Expo의 6R30 부스에서 유리섬유 매트, 탄소섬유 매트, 제습 로터 성형지를 상담하세요."
+title: "China Composites Expo 2026 참가: Zeyusen 제품군과 후속 상담"
+description: "Zeyusen은 2026년 9월 1일부터 3일까지 상하이 China Composites Expo 6R30 부스에 참가했습니다. 유리섬유 매트, 탄소섬유 매트, 제습 로터 성형지와 후속 문의 방법을 확인하세요."
 slug: "zeyusen-china-composites-expo-2026-booth-6r30"
 date: "2026-08-29"
-dateModified: "2026-08-29"
+dateModified: "2026-12-22"
 tags: ["China Composites Expo", "CCE 2026", "유리섬유 매트", "탄소섬유 매트", "제습 로터 성형지", "Zeyusen"]
 image: "/images/blog/cce-2026-zeyusen-booth-6r30.webp"
 ---
 
-# China Composites Expo 2026에서 Zeyusen을 만나보세요, 부스 6R30
+# China Composites Expo 2026 참가: Zeyusen 제품군과 후속 상담
 
-Jiangsu Zeyusen Carbon Fiber Technology Co., Ltd.는 2026년 9월 1일부터 3일까지 China Composites Expo 2026에 참가합니다. 전시장은 상하이 국가회전중심이며 Zeyusen 부스는 6R30입니다.
+Jiangsu Zeyusen Carbon Fiber Technology Co., Ltd.는 2026년 9월 1일부터 3일까지 상하이 국가회전중심에서 열린 China Composites Expo 2026에 6R30 부스로 참가했습니다. 전시회는 종료되었으며, 이 페이지에는 제품 정보와 후속 문의 방법을 남겨 두었습니다.
 
-[공식 참가업체 페이지](https://www.chinacompositesexpo.com/en/netshow-1759-4500860.html)에서 참가 정보를 확인할 수 있습니다. 얇은 섬유 매트나 성형지를 찾고 있다면 실제 사양과 공정 요구사항을 가지고 현장에서 상담할 수 있습니다.
+참가업체 정보는 [공식 참가업체 페이지](https://www.chinacompositesexpo.com/en/netshow-1759-4500860.html)에서 확인할 수 있습니다.
 
 ## 전시회 정보
 
@@ -23,7 +23,7 @@ Jiangsu Zeyusen Carbon Fiber Technology Co., Ltd.는 2026년 9월 1일부터 3�
 | 장소 | 상하이 국가회전중심 |
 | Zeyusen 부스 | 6R30 |
 
-## 부스 6R30에서 상담할 세 가지 제품군
+## 중점적으로 상담한 세 가지 제품군
 
 ### 유리섬유 매트와 베일
 
@@ -37,7 +37,7 @@ Jiangsu Zeyusen Carbon Fiber Technology Co., Ltd.는 2026년 9월 1일부터 3�
 
 [제습 로터 성형지](/glass-fiber/tissue-mat/rotor-paper)는 유리섬유 제품군의 핵심 제품입니다. 목표 평량, 두께, 롤 폭, 골 성형 공정, 함침 시스템과 검증 방법을 준비하면 상담이 더 구체적이 됩니다. 로터 설계마다 실제 공정에서 별도 검증이 필요합니다.
 
-## 현장 상담 전에 준비할 정보
+## 소재 상담을 위해 보내 주실 정보
 
 - 용도와 소재가 담당할 기능;
 - 목표 평량, 두께와 롤 폭;
@@ -49,24 +49,24 @@ Jiangsu Zeyusen Carbon Fiber Technology Co., Ltd.는 2026년 9월 1일부터 3�
 
 아직 모르는 항목은 공급업체 제안 요청으로 표시하십시오. 양산 결정 전에는 실제 수지, 장비와 운전 조건에서 샘플을 검증해야 합니다.
 
-## 방문 계획
+## 전시회 이후 문의
 
-[공식 Zeyusen 참가업체 페이지](https://www.chinacompositesexpo.com/en/netshow-1759-4500860.html)에서 정보를 확인한 후 9월 1일부터 3일 사이에 6R30 부스를 방문해 주세요. 전시회 전에 [문의하기](/contact)를 통해 미팅을 요청하거나 비기밀 요구사항을 보낼 수도 있습니다.
+6R30 부스를 방문하셨거나 전시회에 오지 못하셨더라도 [문의하기](/contact)를 통해 요구사항을 보내 주십시오. China Composites Expo 2026을 언급해 주시면 되며, 첫 문의는 비기밀 요약만으로 충분합니다.
 
 ## FAQ
 
-### China Composites Expo 2026은 언제 열리나요?
+### China Composites Expo 2026은 언제 열렸나요?
 
-2026년 9월 1일부터 3일까지 상하이 국가회전중심에서 열릴 예정입니다.
+2026년 9월 1일부터 3일까지 상하이 국가회전중심에서 열렸습니다.
 
-### Zeyusen의 부스 번호는 무엇인가요?
+### Zeyusen의 부스 번호는 무엇이었나요?
 
-Jiangsu Zeyusen Carbon Fiber Technology Co., Ltd.의 부스는 6R30입니다.
+Jiangsu Zeyusen Carbon Fiber Technology Co., Ltd.의 부스는 6R30이었습니다.
 
-### 전시회에서 어떤 제품을 상담할 수 있나요?
+### 전시회에서 어떤 제품을 중점적으로 상담했나요?
 
-유리섬유 매트와 베일, 탄소섬유 매트, 제습 로터 성형지가 중심입니다.
+유리섬유 매트와 베일, 탄소섬유 매트, 제습 로터 성형지입니다.
 
-### 방문 전에 요구사항을 보낼 수 있나요?
+### 전시회가 끝난 뒤에도 요구사항을 보낼 수 있나요?
 
 네. 용도, 목표 사양, 공정, 시험 방법과 샘플 요구사항을 문의 페이지로 보내 주세요. 기밀 도면은 적절한 비밀유지 절차를 마련한 뒤 공유하십시오.

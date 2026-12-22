@@ -4,10 +4,10 @@ import type { PageContent } from "./page-content";
 export const es: PageContent = {
   seo: {
     home: {
-      title: "ZeYuSen Fiber - Fabricante de Papel para Rotores Desecantes, Mantas de Vidrio y de Carbono",
+      title: "ZeYuSen Fiber | Papel para Rotores Desecantes y Mantas",
       absoluteTitle: true,
       description:
-        "Fabricante de papel de fibra de vidrio para rotores desecantes y de zeolita, además de velos y mantas de fibra de vidrio y mantas de carbono para compuestos y baterías.",
+        "Fabricante de papel de fibra de vidrio para rotores desecantes y de zeolita, además de velos de vidrio y mantas de carbono para compuestos y baterías.",
     },
     about: {
       title: "Acerca de Nuestra Fabricación de Compuestos",
@@ -25,7 +25,7 @@ export const es: PageContent = {
         "Contacte a ZeYuSen Fiber para consultas de productos, muestras, cotizaciones, soporte técnico y soluciones a medida de fibra de carbono o fibra de vidrio.",
     },
     "blog-index": {
-      title: "Guías de Mantas de Carbono, Fibra de Vidrio y Papel para Rotores",
+      title: "Guías de Mantas de Carbono, Vidrio y Papel para Rotores",
       description:
         "Lea guías prácticas sobre mantas de carbono, velos de fibra de vidrio, papel para rotores desecantes, selección y aplicaciones industriales.",
     },
@@ -40,7 +40,7 @@ export const es: PageContent = {
         "Compare mantas de carbono superficiales, conductoras, compuestas, punzonadas y para GDL con datos técnicos.",
     },
     "glass-fiber": {
-      title: "Fabricante de Mantas de Vidrio y Papel para Rotores Desecantes",
+      title: "Fabricante de Mantas de Vidrio y Papel para Rotores",
       description:
         "Adquiera mantas y velos de fibra de vidrio para superficie, cubiertas, paredes, tuberías y baterías, además de papel para rotores desecantes.",
     },
@@ -67,7 +67,7 @@ export const es: PageContent = {
     terms: {
       title: "Términos de Servicio del Sitio Web",
       description:
-        "Revise los términos del sitio web que cubren información de productos, solicitudes de cotización, comunicación comercial y uso aceptable del contenido de ZeYuSen Fiber.",
+        "Términos del sitio web sobre información de productos, solicitudes de cotización, comunicación comercial y uso del contenido de ZeYuSen Fiber.",
     },
   },
   divisionHome: {

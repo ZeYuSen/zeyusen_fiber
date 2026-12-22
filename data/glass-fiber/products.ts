@@ -101,6 +101,8 @@ export const glassFiberCategories: ProductCategory[] = [
         name: "Desiccant Rotor Substrate Paper",
         relatedPosts: ["desiccant-rotor-paper-vs-enthalpy-wheel-media", "desiccant-rotor-substrate-paper-selection-guide", "desiccant-rotor-paper-corrugation-trial-checklist", "composite-reinforcement-rfq-checklist"],
         seoTitle: "Desiccant Rotor Substrate Paper Manufacturer",
+        seoDescription:
+          "Wet-laid glass fiber paper for the flat and corrugated layers of desiccant rotor cores. Basis weight, thickness, width and binder set per project.",
         description:
           "Wet-laid glass fiber forming paper for the flat and corrugated layers of desiccant rotor cores. Basis weight, thickness, width, binder, and converting requirements are confirmed for each rotor project.",
         features: [
@@ -135,7 +137,7 @@ export const glassFiberCategories: ProductCategory[] = [
         relatedPosts: ["fiberglass-surface-tissue-for-composite-finish", "fiberglass-fabric-weight-gsm-oz-conversion-guide"],
         seoTitle: "Fiberglass Roofing Tissue for Bitumen Membranes",
         seoDescription:
-          "Wet-laid fiberglass roofing tissue, 30–100 g/m², used as the glass mat inside bitumen and modified-bitumen (SBS/APP) waterproofing membranes and asphalt shingles. OEM supply, samples on request.",
+          "Wet-laid fiberglass roofing tissue, 30–100 g/m², for bitumen and SBS/APP waterproofing membranes and asphalt shingles. OEM supply, samples on request.",
         description:
           "Fiberglass roofing tissue mat used as reinforcement material in waterproofing membranes and roofing systems. Compatible with bitumen and asphalt applications.",
         features: [
@@ -221,7 +223,7 @@ export const glassFiberCategories: ProductCategory[] = [
         relatedPosts: ["fiberglass-surface-tissue-for-composite-finish", "composite-reinforcement-rfq-checklist"],
         seoTitle: "Glass Fiber Battery Separator for AGM & Lead-Acid",
         seoDescription:
-          "Wet-laid E-glass fiber separator for AGM and lead-acid batteries: high porosity for electrolyte absorption, acid resistance and uniform fiber distribution. OEM supply, samples on request.",
+          "Wet-laid E-glass separator for AGM and lead-acid batteries: high porosity, acid resistance and uniform fibers. OEM supply, samples on request.",
         description:
           "Glass fiber separator used in AGM/lead-acid batteries as separator material between positive and negative plates, providing electrolyte absorption and ion conductivity.",
         features: [

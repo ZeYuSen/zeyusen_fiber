@@ -1,5 +1,6 @@
 ---
 title: "Velo negro de fibra de vidrio para paneles acústicos: guía de aprobación"
+seoTitle: "Velo negro de fibra de vidrio para paneles acústicos"
 description: "Defina el velo negro como revestimiento y relacione la muestra visual, la unión al núcleo y el informe acústico antes de aprobar un cambio de material."
 slug: "black-fiberglass-tissue-acoustic-panel-facing"
 date: "2026-09-12"

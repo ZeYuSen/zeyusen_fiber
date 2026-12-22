@@ -1,6 +1,7 @@
 ---
 title: "Mat de Hilos Cortados vs Roving Tejido: Elegir por Proceso, Carga y Acabado"
-description: "Decida entre mat de hilos cortados, roving tejido, ambos u otra arquitectura según carga, geometría, compatibilidad de resina, superficie y evidencia de proceso."
+seoTitle: "Mat de Hilos Cortados vs Roving Tejido: Cómo Elegir"
+description: "Decida entre mat de hilos cortados, roving tejido, ambos u otra arquitectura según carga, geometría, resina, superficie y evidencia de proceso."
 slug: "fiberglass-chopped-strand-mat-vs-woven-roving"
 date: "2026-05-10"
 dateModified: "2026-08-18"

@@ -1,6 +1,6 @@
 ---
 title: "Dry Fiber Reinforcement Receiving and Storage Checklist"
-description: "A practical receiving, storage, and traceability checklist for dry carbon fiber and fiberglass reinforcement rolls, from delivery inspection through production release."
+description: "A practical receiving, storage and traceability checklist for dry carbon fiber and fiberglass rolls, from delivery inspection to production release."
 slug: "dry-fiber-reinforcement-receiving-storage-checklist"
 date: "2026-08-15"
 dateModified: "2026-08-15"

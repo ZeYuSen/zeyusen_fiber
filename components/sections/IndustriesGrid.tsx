@@ -90,7 +90,6 @@ export function IndustriesGrid() {
                     alt={`${industry.title} — ${home.industries.imageNote}`}
                     fill
                     sizes="(max-width: 1024px) 78vw, 1000px"
-                    quality={75}
                     className="fx-grade object-cover"
                   />
                 </div>
@@ -182,7 +181,7 @@ export function IndustriesGrid() {
                           <Image
                             src={industry.image}
                             alt={`${industry.title} — ${home.industries.imageNote}`}
-                            fill sizes="100vw" quality={75} className="fx-grade object-cover"
+                            fill sizes="100vw" className="fx-grade object-cover"
                           />
                         </div>
                         <p className="text-sm leading-relaxed text-white/70">{industry.description}</p>

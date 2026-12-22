@@ -1,5 +1,6 @@
 ---
 title: "Papel para rotor desecante: registro de pruebas de corrugado e impregnación"
+seoTitle: "Papel para rotor desecante: pruebas de corrugado"
 description: "Organice las pruebas del papel para rotores desecantes con un registro por etapas: papel plano, corrugado, impregnación y muestras de panal."
 slug: "desiccant-rotor-paper-corrugation-trial-checklist"
 date: "2026-09-10"

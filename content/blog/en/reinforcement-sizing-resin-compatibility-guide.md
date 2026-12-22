@@ -1,6 +1,7 @@
 ---
 title: "Reinforcement Sizing and Resin Compatibility: A Buyer's Guide"
-description: "Why fiberglass sizing and chopped strand mat binders must match your resin system, how epoxy and polyester differ, and what to confirm on a data sheet before ordering."
+seoTitle: "Fiber Sizing and Resin Compatibility Guide"
+description: "Why fiberglass sizing and chopped strand mat binders must match your resin, how epoxy and polyester differ, and what to confirm on a data sheet."
 slug: "reinforcement-sizing-resin-compatibility-guide"
 date: "2026-07-16"
 dateModified: "2026-07-16"

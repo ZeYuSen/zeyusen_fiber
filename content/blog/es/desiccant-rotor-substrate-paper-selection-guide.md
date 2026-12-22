@@ -1,6 +1,7 @@
 ---
 title: "Papel base para rotores desecantes: guía de especificación y compra"
-description: "Defina el papel de fibra de vidrio para rotores desecantes: distinga el sustrato del rotor terminado, compare especificaciones de bobina y prepare su solicitud de muestras."
+seoTitle: "Papel base para rotores desecantes: guía de compra"
+description: "Defina el papel de fibra de vidrio para rotores desecantes: distinga sustrato y rotor, compare especificaciones de bobina y prepare su muestra."
 slug: "desiccant-rotor-substrate-paper-selection-guide"
 date: "2026-09-10"
 dateModified: "2026-09-12"

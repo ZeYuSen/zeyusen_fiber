@@ -487,7 +487,7 @@ export const applicationGroupsKo: ApplicationGroupTranslations = {
 export const applicationDetailsEs: ApplicationDetailTranslations = {
   "desiccant-rotors": {
     "title": "Rotores desecantes y de zeolita",
-    "metaDescription": "Papel de fibra de vidrio por vía húmeda para rotores desecantes de gel de sílice y rotores de zeolita / tamiz molecular en deshumidificación industrial, salas secas y concentración de COV.",
+    "metaDescription": "Papel de fibra de vidrio para rotores de gel de sílice y zeolita / tamiz molecular en deshumidificación industrial, salas secas y concentración de COV.",
     "headline": "El sustrato dentro de cada rotor en panal",
     "description": "Los rotores desecantes y de zeolita se fabrican con capas de papel plano y corrugado enrolladas en panal y cargadas con gel de sílice, tamiz molecular o zeolita. Nuestro papel de fibra de vidrio por vía húmeda es el sustrato que los fabricantes corrugan, bobinan e impregnan en sus propias ruedas.",
     "challenge": "El sustrato debe resistir el corrugado y el bobinado sin agrietarse, aceptar la química de impregnación o recubrimiento y mantenerse estable en ciclos repetidos de adsorción y regeneración en caliente. Como cada fabricante usa su propia geometría de canal, adsorbente y proceso, el papel debe ajustarse a ese proceso y no elegirse a partir de una ficha técnica genérica.",
@@ -949,7 +949,7 @@ export const applicationGroupsEs: ApplicationGroupTranslations = {
 export const applicationDetailsPt: ApplicationDetailTranslations = {
   "desiccant-rotors": {
     "title": "Rotores dessecantes e de zeólita",
-    "metaDescription": "Papel de fibra de vidro por via úmida para rotores dessecantes de sílica gel e rotores de zeólita / peneira molecular em desumidificação industrial, salas secas e concentração de COV.",
+    "metaDescription": "Papel de fibra de vidro para rotores de sílica gel e zeólita / peneira molecular em desumidificação industrial, salas secas e concentração de COV.",
     "headline": "O substrato dentro de cada rotor em colmeia",
     "description": "Rotores dessecantes e de zeólita são feitos de camadas de papel plano e corrugado enroladas em colmeia e carregadas com sílica gel, peneira molecular ou zeólita. Nosso papel de fibra de vidro por via úmida é o substrato que os fabricantes corrugam, enrolam e impregnam em suas próprias rodas.",
     "challenge": "O substrato precisa resistir à corrugação e ao enrolamento sem trincar, aceitar a química de impregnação ou revestimento e permanecer estável em ciclos repetidos de adsorção e regeneração a quente. Como cada fabricante usa sua própria geometria de canal, adsorvente e processo, o papel deve ser ajustado a esse processo e não escolhido a partir de uma ficha técnica genérica.",

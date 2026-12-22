@@ -1,6 +1,6 @@
 ---
 title: "Guia de Tecido Híbrido Carbono-Vidro (30g-240gsm)"
-description: "Compare o tecido híbrido carbono-vidro e a manta híbrida para compósitos de energia eólica, automotivo e industrial, incluindo seleção de proporção e relação custo-benefício."
+description: "Compare o tecido híbrido carbono-vidro e a manta híbrida para energia eólica, automotivo e indústria: seleção de proporção e custo-benefício."
 slug: "carbon-glass-hybrid-fabric-benefits"
 date: "2026-05-28"
 tags: ["fibra de carbono", "fibra de vidro", "tecido híbrido", "tecido híbrido carbono-vidro", "manta compósita híbrida", "energia eólica"]

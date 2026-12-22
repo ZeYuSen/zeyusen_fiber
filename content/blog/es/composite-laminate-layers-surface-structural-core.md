@@ -1,6 +1,7 @@
 ---
 title: "Capas del laminado de composite: superficie, estructural y núcleo"
-description: "Cómo combina un laminado de composite refuerzos de superficie, estructurales y de núcleo en un conjunto funcional, y qué especificar por capa al solicitar una cotización."
+seoTitle: "Capas del laminado: superficie, estructural y núcleo"
+description: "Cómo combina un laminado de composite refuerzos de superficie, estructurales y de núcleo, y qué especificar por capa al pedir una cotización."
 slug: "composite-laminate-layers-surface-structural-core"
 date: "2026-07-16"
 dateModified: "2026-07-16"

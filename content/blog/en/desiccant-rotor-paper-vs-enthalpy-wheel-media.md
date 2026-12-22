@@ -1,6 +1,7 @@
 ---
 title: "Desiccant Rotor Paper vs. Enthalpy Wheel Media: What Are You Buying?"
-description: "Clarify whether an enquiry concerns desiccant rotor base paper, energy-recovery media or a replacement wheel before discussing material suitability with a supplier."
+seoTitle: "Desiccant Rotor Paper vs. Enthalpy Wheel Media"
+description: "Clarify whether an enquiry concerns desiccant rotor base paper, energy-recovery media or a replacement wheel before discussing materials with a supplier."
 slug: "desiccant-rotor-paper-vs-enthalpy-wheel-media"
 date: "2026-09-12"
 dateModified: "2026-09-12"

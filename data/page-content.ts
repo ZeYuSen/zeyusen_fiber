@@ -72,10 +72,10 @@ type LegalCopy = {
 const en: PageContent = {
   seo: {
     home: {
-      title: "ZeYuSen Fiber - Desiccant Rotor Paper, Fiberglass Mat & Carbon Fiber Mat Manufacturer",
+      title: "ZeYuSen Fiber | Desiccant Rotor Paper, Glass & Carbon Mats",
       absoluteTitle: true,
       description:
-        "Manufacturer of glass fiber forming paper for desiccant and zeolite rotors, plus fiberglass tissue mats, veils and carbon fiber mats for composite and battery applications.",
+        "Manufacturer of glass fiber paper for desiccant and zeolite rotors, plus fiberglass mats, veils and carbon fiber mats for composites and batteries.",
     },
     about: {
       title: "About Our Composite Manufacturing",

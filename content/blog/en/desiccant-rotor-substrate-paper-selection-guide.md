@@ -1,6 +1,7 @@
 ---
 title: "Desiccant Rotor Substrate Paper: A Buyer's Specification Guide"
-description: "Specify glass fiber forming paper for desiccant rotor cores: separate substrate requirements from rotor performance, compare roll specifications, and prepare a useful sample request."
+seoTitle: "Desiccant Rotor Substrate Paper: Buyer's Guide"
+description: "Specify glass fiber paper for desiccant rotor cores: separate substrate needs from rotor performance, compare roll specs and prepare a sample request."
 slug: "desiccant-rotor-substrate-paper-selection-guide"
 date: "2026-09-10"
 dateModified: "2026-09-12"

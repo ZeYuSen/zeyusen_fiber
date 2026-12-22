@@ -25,6 +25,7 @@ import { getPagesContent } from "@/lib/i18n/pages-content";
 import {
   getCategories,
   getProductContent,
+  getProductNames,
   getApplicationDetail,
 } from "@/lib/data-i18n";
 import { getBlogPosts, getBlogPost, getBlogSlugs } from "@/data/blog";
@@ -189,7 +190,7 @@ export async function generateMetadata({ params }: PageProps<"/[lang]/[[...slug]
   } else if (pageKey === "blog-post") {
     const post = getBlogPost(locale, routeParams.slug);
     if (!post) return {};
-    seo = { title: post.title, description: post.excerpt };
+    seo = { title: post.seoTitle ?? post.title, description: post.excerpt };
     image = post.image;
     type = "article";
   }
@@ -271,7 +272,10 @@ export default async function LocalizedPage({ params }: PageProps<"/[lang]/[[...
               { name: dict.nav.contact, href: localizedHref("contact", locale) },
             ])}
           />
-          <ContactPageContent nav={{ home: dict.nav.home, current: dict.nav.contact }} />
+          <ContactPageContent
+            nav={{ home: dict.nav.home, current: dict.nav.contact }}
+            productNames={getProductNames(locale)}
+          />
         </>
       );
 
@@ -344,6 +348,7 @@ export default async function LocalizedPage({ params }: PageProps<"/[lang]/[[...
               description: product.description,
               image: product.images[0],
               category: category.name,
+              specs: product.specs,
               path,
               locale,
             })}

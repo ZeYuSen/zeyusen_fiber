@@ -1,6 +1,6 @@
 ---
 title: "Guia de Tecido Multiaxial de Fibra de Vidro (300-1200gsm)"
-description: "Selecione tecido multiaxial de fibra de vidro e mantas biaxiais costuradas para pás de turbinas eólicas, coberturas de nacele e compósitos estruturais com orientação direcional."
+description: "Selecione tecido multiaxial de fibra de vidro e mantas biaxiais costuradas para pás eólicas, coberturas de nacele e compósitos estruturais."
 slug: "multiaxial-fiberglass-fabric-for-composites"
 date: "2026-05-28"
 tags: ["fibra de vidro", "tecido multiaxial", "tecido não-ondulado", "manta biaxial costurada", "energia eólica", "reforço estrutural"]

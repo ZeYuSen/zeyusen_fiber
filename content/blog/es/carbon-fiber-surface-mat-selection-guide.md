@@ -1,6 +1,7 @@
 ---
 title: "Guía de selección de mantas de fibra de carbono: superficie, compuesta, agujada y GDL"
-description: "Compare la gama actual de mantas de fibra de carbono por gramaje de catálogo, estructura, función y proceso, desde el velo de 10 g/m² hasta la manta agujada de 350 g/m²."
+seoTitle: "Guía de selección de mantas de fibra de carbono"
+description: "Compare las mantas de fibra de carbono por gramaje, estructura, función y proceso, desde el velo de 10 g/m² hasta la manta agujada de 350 g/m²."
 slug: "carbon-fiber-surface-mat-selection-guide"
 date: "2026-05-28"
 dateModified: "2026-08-29"

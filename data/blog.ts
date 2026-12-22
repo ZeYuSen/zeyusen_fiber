@@ -15,6 +15,8 @@ export type TocHeading = { id: string; text: string; level: 2 | 3 };
 export type BlogPost = {
   slug: string;
   title: string;
+  // Shorter <title> for articles whose headline is too long for search results.
+  seoTitle?: string;
   excerpt: string;
   date: string;
   dateModified?: string;
@@ -124,6 +126,7 @@ function readBlogPost(dir: string, fileName: string): BlogPost {
   return {
     slug: String(data.slug ?? fileName.replace(/\.md$/, "")),
     title: String(data.title ?? "Untitled Article"),
+    seoTitle: data.seoTitle ? String(data.seoTitle) : undefined,
     excerpt: String(data.description ?? ""),
     date: String(data.date ?? ""),
     dateModified: data.dateModified ? String(data.dateModified) : undefined,

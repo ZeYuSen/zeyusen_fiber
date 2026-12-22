@@ -1,6 +1,6 @@
 ---
 title: "3K, 6K, 12K Carbon Fiber Tow Size Guide"
-description: "What 3K, 6K, and 12K mean for carbon fiber tow and yarn (about 3,000, 6,000, and 12,000 filaments), what they do not specify, and which fields to include in a fabric RFQ."
+description: "What 3K, 6K and 12K mean for carbon fiber tow (about 3,000, 6,000 and 12,000 filaments), what they do not specify, and what to include in an RFQ."
 slug: "carbon-fiber-tow-size-3k-6k-12k-guide"
 date: "2026-07-13"
 dateModified: "2026-10-02"

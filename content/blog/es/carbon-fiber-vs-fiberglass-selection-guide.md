@@ -1,5 +1,6 @@
 ---
 title: "Fibra de carbono vs fibra de vidrio: guía práctica de selección"
+seoTitle: "Fibra de carbono vs fibra de vidrio: guía de selección"
 description: "Compare fibra de carbono y fibra de vidrio según la pieza, las cargas, el proceso, la validación y las condiciones de compra antes de elegir un refuerzo."
 slug: "carbon-fiber-vs-fiberglass-selection-guide"
 date: "2026-07-12"

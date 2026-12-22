@@ -257,6 +257,18 @@ export function getCategories(
     : getGlassCategories(locale, options);
 }
 
+// Localized names of every product, keyed "division/category/product" (the
+// value of the contact page's ?product= parameter).
+export function getProductNames(locale: Locale): Record<string, string> {
+  return Object.fromEntries(
+    (["carbon", "glass"] as const).flatMap((division) =>
+      getCategories(division, locale, { includeOnRequest: true }).flatMap((category) =>
+        category.products.map((product) => [`${division}/${category.slug}/${product.slug}`, product.name]),
+      ),
+    ),
+  );
+}
+
 function getApplicationProductNames(locale: Locale, slug: string): string[] {
   return (applicationProductKeys[slug] ?? []).map((key) => {
     const category = getCategories(key.division, locale).find(

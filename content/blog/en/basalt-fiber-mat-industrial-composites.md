@@ -1,5 +1,6 @@
 ---
 title: "Basalt Fiber Mat for Composites: Selection & Validation Guide"
+seoTitle: "Basalt Fiber Mat for Composites: Selection Guide"
 description: "Evaluate basalt fiber mat by format, areal weight, binder or sizing, resin, process, supplier evidence, and a controlled laminate trial."
 slug: "basalt-fiber-mat-industrial-composites"
 date: "2026-08-06"

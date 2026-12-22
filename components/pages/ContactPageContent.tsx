@@ -1,8 +1,9 @@
 "use client";
 
-import { useState, useRef } from "react";
+import { Suspense, useCallback, useEffect, useState, useRef } from "react";
 import Image from "next/image";
 import Link from "next/link";
+import { useSearchParams } from "next/navigation";
 import { Send } from "lucide-react";
 import { contactInfo, whatsappPhone, companyNameFor, addressFor } from "@/lib/contact";
 import { Turnstile, type TurnstileInstance } from "@marsidev/react-turnstile";
@@ -13,7 +14,25 @@ import { PageMediaHero } from "@/components/ui/PageMediaHero";
 import { pageHeroImages } from "@/lib/site-images";
 import { trackLead } from "@/lib/analytics";
 
-export default function ContactPageContent({ nav }: { nav?: { home: string; current: string } }) {
+// Reads ?product= (set by the product page's inquiry button). Kept apart from
+// the form because useSearchParams opts its Suspense boundary out of
+// prerendering, and the form should stay in the static HTML.
+function ProductFromUrl({ onProduct }: { onProduct: (key: string) => void }) {
+  const key = useSearchParams().get("product");
+  useEffect(() => {
+    if (key) onProduct(key);
+  }, [key, onProduct]);
+  return null;
+}
+
+export default function ContactPageContent({
+  nav,
+  productNames,
+}: {
+  nav?: { home: string; current: string };
+  // Localized product names keyed "division/category/product".
+  productNames: Record<string, string>;
+}) {
   const locale = useLocale();
   const c = getPagesContent(locale).contact;
   const [formData, setFormData] = useState({
@@ -29,6 +48,19 @@ export default function ContactPageContent({ nav }: { nav?: { home: string; curr
   const [status, setStatus] = useState<"idle" | "sending" | "success" | "error">("idle");
   const [turnstileToken, setTurnstileToken] = useState<string | null>(null);
   const turnstileRef = useRef<TurnstileInstance>(null);
+  const [sourcePage, setSourcePage] = useState<string | null>(null);
+
+  const prefillProduct = useCallback(
+    (key: string) => {
+      if (!Object.hasOwn(productNames, key)) return;
+      const [division, category, product] = key.split("/");
+      setSourcePage(
+        localizedHref(division === "carbon" ? "carbon-product" : "glass-product", locale, { category, product }),
+      );
+      setFormData((data) => ({ ...data, division, product_interest: productNames[key] }));
+    },
+    [locale, productNames],
+  );
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -39,7 +71,7 @@ export default function ContactPageContent({ nav }: { nav?: { home: string; curr
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
           ...formData,
-          source_page: window.location.pathname,
+          source_page: sourcePage ?? window.location.pathname,
           turnstileToken,
         }),
       });
@@ -71,6 +103,9 @@ export default function ContactPageContent({ nav }: { nav?: { home: string; curr
 
   return (
     <>
+      <Suspense fallback={null}>
+        <ProductFromUrl onProduct={prefillProduct} />
+      </Suspense>
       <PageMediaHero
         eyebrow={c.eyebrow}
         title={c.title}

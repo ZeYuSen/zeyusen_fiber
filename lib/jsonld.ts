@@ -1,6 +1,7 @@
 import { absoluteUrl, siteConfig, siteNameFor } from "./seo";
 import { contactInfo, companyNameFor } from "./contact";
 import type { Locale } from "./i18n/config";
+import type { ProductSpec } from "@/types/product";
 
 const logoSrc = "/logo.png?v=logo-20260626";
 
@@ -59,7 +60,8 @@ export function organizationJsonLd(locale: Locale = "en") {
   const name = isZh ? siteConfig.zhLegalName : siteConfig.legalName;
   return {
     "@context": "https://schema.org",
-    "@type": ["Organization", "Manufacturer"],
+    "@type": "Corporation",
+    tickerSymbol: `NEEQ ${contactInfo.neeq.code}`,
     "@id": organizationId,
     name,
     alternateName: alternateNamesExcept(name, companyNameFor(locale)),
@@ -96,10 +98,7 @@ export function organizationJsonLd(locale: Locale = "en") {
       latitude: contactInfo.geo.latitude,
       longitude: contactInfo.geo.longitude,
     },
-    areaServed: {
-      "@type": "GeoShape",
-      name: "Worldwide",
-    },
+    areaServed: "Worldwide",
     contactPoint: {
       "@type": "ContactPoint",
       telephone: contactInfo.phones[0],
@@ -135,7 +134,6 @@ export function organizationJsonLd(locale: Locale = "en") {
         "South Korea",
       ],
       availableDeliveryMethod: "http://purl.org/goodrelations/v1#DeliveryModeFreight",
-      acceptedPaymentMethod: ["FOB", "CIF", "CFR", "EXW"],
     },
     sameAs: contactInfo.sameAs,
   };
@@ -194,6 +192,7 @@ export function productJsonLd({
   description,
   image,
   category,
+  specs,
   path,
   locale = "en",
 }: {
@@ -201,6 +200,7 @@ export function productJsonLd({
   description: string;
   image: string;
   category: string;
+  specs: ProductSpec[];
   path: string;
   locale?: Locale;
 }) {
@@ -227,6 +227,11 @@ export function productJsonLd({
       audienceType: "B2B buyers, distributors, and composite manufacturers",
     },
     additionalProperty: [
+      ...specs.map((spec) => ({
+        "@type": "PropertyValue",
+        name: spec.label,
+        value: spec.value,
+      })),
       {
         "@type": "PropertyValue",
         name: "Sales model",

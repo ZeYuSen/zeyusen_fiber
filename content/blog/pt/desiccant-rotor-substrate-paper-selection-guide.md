@@ -1,6 +1,7 @@
 ---
 title: "Papel-base para rotores dessecantes: guia de especificação e compra"
-description: "Especifique o papel de fibra de vidro para rotores dessecantes, separe os requisitos do substrato do desempenho do rotor e prepare uma solicitação de amostras comparável."
+seoTitle: "Papel-base para rotores dessecantes: guia de compra"
+description: "Especifique o papel de fibra de vidro para rotores dessecantes, separe substrato e desempenho do rotor e prepare uma solicitação de amostras."
 slug: "desiccant-rotor-substrate-paper-selection-guide"
 date: "2026-09-10"
 dateModified: "2026-09-12"

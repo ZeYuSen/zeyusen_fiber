@@ -1,5 +1,6 @@
 ---
 title: "Carbon Fiber Mat Selection Guide: Surface, Composite, Needled and GDL Mats"
+seoTitle: "Carbon Fiber Mat Selection Guide: Surface to GDL Mats"
 description: "Compare the current carbon fiber mat range by catalog weight, construction, intended function and process, from 10 g/m² surface mat to 350 g/m² needled mat."
 slug: "carbon-fiber-surface-mat-selection-guide"
 date: "2026-05-28"

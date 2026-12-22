@@ -1,5 +1,5 @@
 import { absoluteUrl, siteConfig } from "@/lib/seo";
-import { contactInfo } from "@/lib/contact";
+import { contactInfo, companyNameFor, addressFor } from "@/lib/contact";
 import type { Locale } from "@/lib/i18n/config";
 import {
   localizedHref,
@@ -7,7 +7,8 @@ import {
   type RouteParams,
 } from "@/lib/i18n/routes";
 import { getPageContent } from "@/data/page-content";
-import { getCategories, getApplicationDetail } from "@/lib/data-i18n";
+import { getPagesContent } from "@/lib/i18n/pages-content";
+import { getCategories, getApplicationDetail, getProductContent } from "@/lib/data-i18n";
 import { getBlogPost, getBlogPosts } from "@/data/blog";
 
 // Renders a plain-text/markdown representation of a resolved page for AI agents
@@ -31,6 +32,17 @@ Canonical: ${abs(key, locale, params)}
 - Phone: ${contactInfo.phones[0]}
 - Address: ${contactInfo.address}
 `;
+}
+
+type QA = { question: string; answer: string };
+
+function bullets(items: string[]): string {
+  return items.map((item) => `- ${item}`).join("\n");
+}
+
+function faqSection(items: QA[] | undefined): string {
+  if (!items?.length) return "";
+  return `\n## FAQ\n${items.map((f) => `### ${f.question}\n${f.answer}`).join("\n\n")}\n`;
 }
 
 function categoryLinks(division: "carbon" | "glass", locale: Locale): string {
@@ -125,7 +137,7 @@ ${categoryLinks(division, locale)}
 
 ## ${copy.closingTitle}
 ${copy.closingBody}
-${footer(locale, key)}`;
+${faqSection(content.divisionFaq[division])}${footer(locale, key)}`;
 }
 
 function buildApplications(locale: Locale, key: "applications" | "applications-glass"): string {
@@ -139,15 +151,82 @@ ${hub}
 ${footer(locale, key)}`;
 }
 
-// SEO-metadata fallback for pages whose body lives in React components
-// (about/services/contact) or is out of the enriched scope (products, etc.).
-function buildFromSeo(locale: Locale, key: PageKey, params?: RouteParams): string | null {
-  const seo = getPageContent(locale).seo[key];
-  if (!seo) return null;
-  return `# ${seo.title}
+function buildAbout(locale: Locale): string {
+  const { about } = getPagesContent(locale);
+  const { labels } = about.profile;
+  const { story2, story3 } = about;
+  return `# ${about.title}
 
-> ${seo.description}
-${footer(locale, key, params)}`;
+> ${getPageContent(locale).seo.about.description}
+
+${about.story1}
+
+${story2.pre}${story2.carbonLink}${story2.mid}${story2.glassLink}${story2.post}
+
+${story3.pre}${story3.servicesLink}${story3.post}
+
+## ${about.profile.title}
+- ${labels.englishName}: ${siteConfig.legalName}
+- ${labels.chineseName}: ${contactInfo.zhCompany}
+- ${labels.brand}: ${siteConfig.name}, ${siteConfig.zhName}, ${siteConfig.zhShortName}
+- ${labels.founded}: ${contactInfo.foundingDate}
+- ${labels.neeq}: ${contactInfo.neeq.code} (${contactInfo.neeq.listingDate})
+- ${labels.creditCode}: ${contactInfo.creditCode}
+- ${labels.address}: ${addressFor(locale)}
+- ${labels.website}: ${siteConfig.url}
+
+## ${about.factory.title}
+${about.factory.intro}
+
+${bullets(about.factory.stats.map((s) => `${s.label}: ${s.num}${s.unit ? ` ${s.unit}` : ""}`))}
+
+## ${about.whyTitle}
+${bullets(about.values.map((v) => `**${v.title}**: ${v.description}`))}
+
+## ${about.journeyTitle}
+${bullets(about.milestones.map((m) => `${m.year}: ${m.event}`))}
+${faqSection(about.profile.faq)}${footer(locale, "about")}`;
+}
+
+function buildServices(locale: Locale): string {
+  const { services } = getPagesContent(locale);
+  const { lead2 } = services;
+  return `# ${services.title}
+
+> ${getPageContent(locale).seo.services.description}
+
+${services.lead1}
+
+${lead2.pre}${lead2.carbonLink}${lead2.mid}${lead2.glassLink}${lead2.post}
+
+## ${services.servicesHeading}
+${services.services.map((s) => `### ${s.title}\n${s.description}\n\n${bullets(s.features)}`).join("\n\n")}
+
+## ${services.processTitle}
+${services.steps.map((s, i) => `${i + 1}. **${s.title}**: ${s.desc}`).join("\n")}
+${footer(locale, "services")}`;
+}
+
+function buildContact(locale: Locale): string {
+  const { contact } = getPagesContent(locale);
+  return `# ${contact.title}
+
+> ${contact.lead}
+
+## ${contact.contactInfoHeading}
+- ${contact.companyLabel}: ${companyNameFor(locale)}
+- ${contact.emailLabel}: ${contactInfo.emails[0]}
+- ${contact.phoneLabel}: ${contactInfo.phones[0]}
+- WhatsApp: ${contactInfo.phones[1]}
+- ${contact.addressLabel}: ${addressFor(locale)}
+
+## ${contact.fasterHeading}
+${contact.fasterIntro}
+
+${bullets(contact.fasterList)}
+
+${contact.fasterOutro}
+${faqSection(contact.faqs.map((f) => ({ question: f.q, answer: f.a })))}${footer(locale, "contact")}`;
 }
 
 function buildCategory(locale: Locale, division: "carbon" | "glass", params: RouteParams): string | null {
@@ -171,12 +250,29 @@ function buildProduct(locale: Locale, division: "carbon" | "glass", params: Rout
   const product = category?.products.find((p) => p.slug === params.product);
   if (!category || !product) return null;
   const key = division === "carbon" ? "carbon-product" : "glass-product";
+  const content = getProductContent(locale, division, category.slug, product.slug);
+  const overview = content?.overview?.length ? `\n## Overview\n${content.overview.join("\n\n")}\n` : "";
+  const guides = (product.relatedPosts ?? [])
+    .map((slug) => getBlogPost(locale, slug))
+    .filter((post) => post !== undefined)
+    .map((post) => `[${post.title}](${abs("blog-post", locale, { slug: post.slug })})`);
   return `# ${product.name}
 
 > ${product.description}
 ${product.onRequest ? "\nAvailability: supplied on request (not a stocked catalog item). Send a specification to confirm availability, MOQ, and lead time.\n" : ""}
 Category: [${category.name}](${abs(division === "carbon" ? "carbon-category" : "glass-category", locale, { category: category.slug })})
-${footer(locale, key, params)}`;
+
+## Key Features
+${bullets(product.features)}
+
+## Specifications
+| Parameter | Value |
+| --- | --- |
+${product.specs.map((spec) => `| ${spec.label} | ${spec.value} |`).join("\n")}
+${overview}
+## Applications
+${bullets(product.applications)}
+${faqSection(content?.faqs)}${guides.length ? `\n## Related Guides\n${bullets(guides)}\n` : ""}${footer(locale, key, params)}`;
 }
 
 function buildApplicationDetail(locale: Locale, division: "carbon" | "glass", params: RouteParams): string | null {
@@ -186,6 +282,31 @@ function buildApplicationDetail(locale: Locale, division: "carbon" | "glass", pa
   return `# ${detail.title}
 
 > ${detail.metaDescription}
+
+${detail.description}
+
+## Challenge
+${detail.challenge}
+
+## Typical Components
+${bullets(detail.components)}
+
+## Benefits
+${bullets(detail.benefits)}
+
+## Selection Criteria
+${bullets(detail.selectionCriteria)}
+
+## Products
+${bullets(
+    detail.products.map(({ name, key: ref }) => {
+      const href =
+        "product" in ref
+          ? abs(ref.division === "carbon" ? "carbon-product" : "glass-product", locale, { category: ref.category, product: ref.product })
+          : abs(ref.division === "carbon" ? "carbon-category" : "glass-category", locale, { category: ref.category });
+      return `[${name}](${href})`;
+    }),
+  )}
 ${footer(locale, key, params)}`;
 }
 
@@ -224,9 +345,11 @@ export function renderMarkdownPage(
     case "glass-application":
       return buildApplicationDetail(locale, "glass", params);
     case "about":
+      return buildAbout(locale);
     case "services":
+      return buildServices(locale);
     case "contact":
-      return buildFromSeo(locale, pageKey, params);
+      return buildContact(locale);
     default:
       return null;
   }

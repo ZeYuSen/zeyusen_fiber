@@ -1,6 +1,7 @@
 ---
 title: "Sizing de reforço e compatibilidade com a resina: guia do comprador"
-description: "Por que o sizing da fibra de vidro e os aglutinantes da manta de fibras cortadas devem corresponder ao seu sistema de resina, como epóxi e poliéster diferem, e o que confirmar em uma ficha técnica antes de comprar."
+seoTitle: "Sizing e compatibilidade com a resina: guia"
+description: "Por que o sizing e os aglutinantes da manta devem corresponder à sua resina, como epóxi e poliéster diferem e o que confirmar na ficha técnica."
 slug: "reinforcement-sizing-resin-compatibility-guide"
 date: "2026-07-16"
 dateModified: "2026-07-16"

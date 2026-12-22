@@ -3,13 +3,15 @@ import type { DivisionTranslations } from "./types";
 export const carbonFiberPt: DivisionTranslations = {
   "carbon-fiber-mat": {
     "name": "Manta de Fibra de Carbono",
-        "seoTitle": "Fabricante de Mantas de Fibra de Carbono",
+        "seoTitle": "Mantas e Véus de Fibra de Carbono 10-350 g/m²",
     "description": "Mantas de fibra de carbono de alto desempenho para condutividade, resistência térmica e aplicações em compósitos sensíveis à corrosão em células de combustível, defesa e indústria.",
+    "seoDescription": "Mantas de fibra de carbono condutivas e resistentes à corrosão para células de combustível, defesa e compósitos industriais.",
     "products": {
       "surface-mat-10g": {
         "name": "Véu de Superfície de Fibra de Carbono 10g",
         "seoTitle": "Fabricante de Véu de Fibra de Carbono 10g",
         "description": "Véu de superfície ultra-fino de fibra de carbono 10g/m² com condutividade elétrica e desempenho térmico superiores. Ideal para aplicações militares e componentes de células de combustível.",
+        "seoDescription": "Véu de superfície de fibra de carbono ultrafino de 10 g/m², condutivo e leve, para aplicações militares e células de combustível.",
         "features": [
           "Peso ultra-reduzido de 10g/m²",
           "Excelente condutividade elétrica",
@@ -37,6 +39,7 @@ export const carbonFiberPt: DivisionTranslations = {
         "name": "Véu de Superfície de Fibra de Carbono 20g",
         "seoTitle": "Fabricante de Véu de Fibra de Carbono 20g",
         "description": "Véu de superfície de fibra de carbono 20g/m² projetado para aplicações de aquecimento elétrico, moldes de turbinas eólicas e revestimento externo de células de combustível.",
+        "seoDescription": "Véu de superfície de fibra de carbono de 20 g/m² para aquecimento elétrico, moldes de turbinas eólicas e células de combustível.",
         "features": [
           "Otimizado para aquecimento elétrico",
           "Compatível com moldes de turbinas eólicas",
@@ -146,6 +149,7 @@ export const carbonFiberPt: DivisionTranslations = {
         "name": "Manta Agulhada de Fibra de Carbono",
         "seoTitle": "Fabricante de Manta Agulhada de Fibra de Carbono",
         "description": "Manta agulhada de fibra de carbono de 350g/m² com propriedades mecânicas superiores e condutividade elétrica. Fabricada pelo processo de agulhamento para maior entrelaçamento das fibras.",
+        "seoDescription": "Manta agulhada de fibra de carbono de 350 g/m², fabricada por agulhamento, com alta resistência mecânica e condutividade elétrica.",
         "features": [
           "Alta resistência mecânica",
           "Estrutura agulhada",
@@ -172,6 +176,7 @@ export const carbonFiberPt: DivisionTranslations = {
         "name": "Véu de Superfície de Fibra de Carbono 30g",
         "seoTitle": "Fabricante de Véu de Fibra de Carbono 30g",
         "description": "Feltro de superfície de fibra de carbono 30g com excelente condutividade elétrica. Utiliza fibra de carbono fina como matéria-prima, leve e resistente, flexível e adaptável a diferentes formas de superfície.",
+        "seoDescription": "Feltro de superfície de fibra de carbono de 30 g/m², condutivo, leve e flexível, adaptável a diferentes formas de superfície.",
         "features": [
           "Excelente condutividade elétrica",
           "Baixa densidade, alta resistência",
@@ -199,7 +204,9 @@ export const carbonFiberPt: DivisionTranslations = {
       },
       "fuel-cell-gdl": {
         "name": "Manta de Fibra de Carbono para GDL de Células de Combustível de Hidrogênio",
+        "seoTitle": "Manta de Carbono para GDL de Células de Combustível",
         "description": "Feltro de fibra de carbono de alto desempenho projetado especificamente para aplicações na Camada de Difusão de Gás (GDL) de células de combustível de hidrogênio. Apresenta estrutura porosa uniforme, alta área superficial para difusão de combustível, baixa resistência e alta condutividade elétrica.",
+        "seoDescription": "Feltro de fibra de carbono para camadas de difusão de gás (GDL) de células de combustível de hidrogênio: poros uniformes e baixa resistência elétrica.",
         "features": [
           "Forma porosa uniforme e alta área superficial",
           "Excelentes canais de difusão de combustível",
@@ -231,10 +238,12 @@ export const carbonFiberPt: DivisionTranslations = {
   "carbon-fiber-cloth": {
     "name": "Tecido de Fibra de Carbono",
     "description": "Tecidos trançados de fibra de carbono de alto módulo para reforço estrutural, produtos de fibra de carbono e aplicações automotivas. Disponível em vários padrões de trama.",
+    "seoDescription": "Tecidos de fibra de carbono de alto módulo, em vários padrões de trama, para reforço estrutural, produtos de carbono e uso automotivo.",
     "products": {
       "hybrid-woven-cloth": {
         "name": "Tecido Trançado Híbrido Carbono-Vidro",
         "description": "Tecido trançado híbrido carbono-vidro de 200-240g/m² combinando alto módulo com eficiência de custo. Adequado para produtos de fibra de carbono e aplicações decorativas.",
+        "seoDescription": "Tecido híbrido carbono-vidro de 200-240 g/m² que combina alto módulo e custo eficiente para produtos de carbono e uso decorativo.",
         "features": [
           "Trama híbrida carbono-vidro",
           "Alto módulo (T300)",
@@ -288,6 +297,7 @@ export const carbonFiberPt: DivisionTranslations = {
       "plain-cloth": {
         "name": "Tecido Plano de Fibra de Carbono",
         "description": "Tecido plano de fibra de carbono de 200g/m² grau T300. A estrutura balanceada oferece resistência igual em ambas as direções, ideal para aplicações em painéis planos.",
+        "seoDescription": "Tecido plano de fibra de carbono de 200 g/m², grau T300, com resistência igual em ambas as direções para painéis planos.",
         "features": [
           "Padrão de trama plana",
           "Fibra de carbono grau T300",
@@ -321,6 +331,7 @@ export const carbonFiberPt: DivisionTranslations = {
         "name": "Fibra de Carbono Cortada",
         "seoTitle": "Fabricante de Fibra de Carbono Cortada",
         "description": "Filamentos de fibra de carbono cortados mecanicamente para plásticos modificados reforçados, construção civil, aquecimento elétrico, materiais de blindagem e aplicações em novas energias.",
+        "seoDescription": "Fibra de carbono cortada para plásticos modificados reforçados, construção civil, aquecimento elétrico, blindagem e novas energias.",
         "features": [
           "Dispersão uniforme",
           "Leve e alta resistência",
@@ -349,6 +360,7 @@ export const carbonFiberPt: DivisionTranslations = {
         "name": "Pó de Fibra de Carbono",
         "seoTitle": "Fabricante de Pó de Fibra de Carbono Condutivo",
         "description": "Pó de fibra de carbono moído (fibra de carbono micronizada) para uso como carga de alto desempenho em compósitos. Mantém as excelentes propriedades da fibra de carbono na forma de pó.",
+        "seoDescription": "Pó de fibra de carbono moída (micronizada) para uso como carga de alto desempenho em materiais compósitos.",
         "features": [
           "Grande área superficial específica",
           "Fácil molhabilidade pela resina",

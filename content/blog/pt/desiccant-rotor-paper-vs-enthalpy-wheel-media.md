@@ -1,5 +1,6 @@
 ---
 title: "Papel para rotor dessecante e meio de roda entálpica: o que comprar?"
+seoTitle: "Papel para rotor dessecante vs meio de roda entálpica"
 description: "Diferencie papel-base para rotores dessecantes, meio de recuperação de energia e roda de reposição antes de discutir a adequação do material com o fornecedor."
 slug: "desiccant-rotor-paper-vs-enthalpy-wheel-media"
 date: "2026-09-12"

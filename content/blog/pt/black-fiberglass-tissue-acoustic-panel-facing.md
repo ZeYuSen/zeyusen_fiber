@@ -1,5 +1,6 @@
 ---
 title: "Véu preto de fibra de vidro para painéis acústicos: guia de aprovação"
+seoTitle: "Véu preto de fibra de vidro para painéis acústicos"
 description: "Defina o véu preto como revestimento e relacione a amostra visual, a colagem ao núcleo e o relatório acústico antes de aprovar uma mudança de material."
 slug: "black-fiberglass-tissue-acoustic-panel-facing"
 date: "2026-09-12"

@@ -610,10 +610,12 @@ export const glassFiberKo: DivisionTranslations = {
   },
   "chopped-strand-mat": {
     "name": "촙드 스트랜드 매트",
+    "seoTitle": "유리섬유 촙드 스트랜드 매트(CSM)",
     "description": "핸드 레이업, 오픈 몰딩, 자동차, 선박 및 건설 적층에 적합한 무작위 섬유 분포를 갖춘 유리섬유 촙드 스트랜드 매트.",
     "products": {
       "chopped-strand-mat": {
         "name": "촙드 스트랜드 매트",
+        "seoTitle": "핸드 레이업용 촙드 스트랜드 매트",
         "description": "핸드 레이업, 오픈 몰딩, 일반 유리섬유 적층 생산을 위한 무작위 섬유 분포의 표준 촙드 스트랜드 매트.",
         "features": [
           "무작위 섬유 분포",

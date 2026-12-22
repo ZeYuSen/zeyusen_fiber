@@ -1,6 +1,7 @@
 ---
 title: "Camadas do laminado composto: superfície, estrutural e núcleo"
-description: "Como um laminado composto combina reforços de superfície, estruturais e de núcleo em uma pilha funcional, e o que especificar por camada ao solicitar uma cotação."
+seoTitle: "Camadas do laminado: superfície, estrutural e núcleo"
+description: "Como um laminado composto combina reforços de superfície, estruturais e de núcleo, e o que especificar por camada ao solicitar uma cotação."
 slug: "composite-laminate-layers-surface-structural-core"
 date: "2026-07-16"
 dateModified: "2026-07-16"

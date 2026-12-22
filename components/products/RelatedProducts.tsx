@@ -35,7 +35,6 @@ export function RelatedProducts({
                   src={product.images[0]}
                   alt={product.name}
                   fill
-                  quality={68}
                   sizes="(max-width: 768px) 50vw, 20vw"
                   className="object-cover transition-transform duration-700 ease-out group-hover:scale-[1.02]"
                 />

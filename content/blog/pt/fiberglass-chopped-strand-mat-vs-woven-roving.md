@@ -1,6 +1,7 @@
 ---
 title: "Manta de Fibras Cortadas vs Roving Tecido: Escolha por Processo, Carga e Acabamento"
-description: "Escolha manta de fibras cortadas, roving tecido, ambos ou outra arquitetura conforme carga, geometria, compatibilidade da resina, superfície e evidência de processo."
+seoTitle: "Manta de Fibras Cortadas vs Roving Tecido: Como Escolher"
+description: "Escolha manta de fibras cortadas, roving tecido, ambos ou outra arquitetura conforme carga, geometria, resina, superfície e evidência de processo."
 slug: "fiberglass-chopped-strand-mat-vs-woven-roving"
 date: "2026-05-10"
 dateModified: "2026-08-18"

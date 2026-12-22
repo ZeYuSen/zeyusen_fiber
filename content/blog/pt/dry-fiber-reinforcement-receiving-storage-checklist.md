@@ -1,5 +1,6 @@
 ---
 title: "Checklist de recebimento e armazenamento de reforços de fibra seca"
+seoTitle: "Recebimento e armazenamento de fibra seca: checklist"
 description: "Um checklist prático de recebimento, armazenamento e rastreabilidade para rolos de reforço seco de fibra de carbono e fibra de vidro."
 slug: "dry-fiber-reinforcement-receiving-storage-checklist"
 date: "2026-08-15"

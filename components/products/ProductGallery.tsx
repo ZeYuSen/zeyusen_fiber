@@ -57,7 +57,6 @@ export function ProductGallery({ images, name }: { images: string[]; name: strin
                 src={images[activeIndex]}
                 alt={`${name} - Image ${activeIndex + 1}`}
                 fill
-                quality={68}
                 sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 600px"
                 className="object-cover"
                 preload={activeIndex === 0}

@@ -1,5 +1,6 @@
 ---
 title: "Papel para rotor dessecante: registro de testes de ondulação e impregnação"
+seoTitle: "Papel para rotor dessecante: testes de ondulação"
 description: "Planeje testes rastreáveis do papel para rotor dessecante, da folha plana à estrutura de colmeia, com um modelo de registro por etapa."
 slug: "desiccant-rotor-paper-corrugation-trial-checklist"
 date: "2026-09-10"

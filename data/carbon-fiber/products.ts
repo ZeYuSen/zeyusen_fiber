@@ -157,6 +157,8 @@ export const carbonFiberCategories: ProductCategory[] = [
         name: "Carbon Fiber Needled Mat",
         relatedPosts: ["carbon-fiber-surface-mat-selection-guide"],
         seoTitle: "Carbon Fiber Needled Mat Manufacturer",
+        seoDescription:
+          "350 g/m² needle-punched carbon fiber mat with high mechanical strength and electrical conductivity for industrial composite applications.",
         description:
           "350g/m² high-strength carbon fiber needled mat with superior mechanical properties and electrical conductivity. Manufactured through needle-punching process for enhanced fiber entanglement.",
         features: [
@@ -188,6 +190,8 @@ export const carbonFiberCategories: ProductCategory[] = [
         name: "Carbon Fiber Surface Mat 30g",
         relatedPosts: ["carbon-fiber-surface-mat-selection-guide", "composite-laminate-layers-surface-structural-core"],
         seoTitle: "Carbon Fiber Surface Mat 30g Manufacturer",
+        seoDescription:
+          "30 g/m² carbon fiber surface mat: electrically conductive, lightweight and flexible, adapting easily to different surface shapes.",
         description:
           "30g carbon fiber surface felt with excellent electrical conductivity. Uses fine carbon fiber as raw material, lightweight while maintaining strength, flexible and adaptable to different surface shapes.",
         features: [
@@ -223,6 +227,8 @@ export const carbonFiberCategories: ProductCategory[] = [
         name: "Carbon Fiber Mat for Hydrogen Fuel Cell GDL",
         relatedPosts: ["carbon-fiber-surface-mat-selection-guide"],
         seoTitle: "Fuel Cell GDL Carbon Fiber Mat Manufacturer",
+        seoDescription:
+          "Carbon fiber felt for hydrogen fuel cell gas diffusion layers (GDL): uniform pore structure, high surface area, low resistance and high conductivity.",
         description:
           "High-performance carbon fiber felt designed specifically for hydrogen fuel cell Gas Diffusion Layer (GDL) applications. Features uniform pore structure, high surface area for fuel diffusion, low resistance and high electrical conductivity.",
         features: [

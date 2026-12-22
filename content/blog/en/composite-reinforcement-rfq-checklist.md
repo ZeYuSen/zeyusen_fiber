@@ -1,6 +1,6 @@
 ---
 title: "Composite Reinforcement RFQ Checklist for Buyers"
-description: "Prepare a clearer carbon fiber or fiberglass RFQ with the part, material form, specifications, resin process, quantity, packaging, quality, and document requirements."
+description: "Prepare a clearer carbon fiber or fiberglass RFQ: part, material form, specifications, resin process, quantity, packaging, quality and documents."
 slug: "composite-reinforcement-rfq-checklist"
 date: "2026-07-12"
 dateModified: "2026-09-10"

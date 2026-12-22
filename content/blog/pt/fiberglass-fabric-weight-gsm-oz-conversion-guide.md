@@ -1,6 +1,7 @@
 ---
 title: "Conversor de GSM para oz e tabela de peso de tecido de fibra de vidro"
-description: "Converta GSM (g/m²) e oz/yd² na hora: 1 oz/yd² = 33,906 g/m², 200 gsm = 5,9 oz e 400 gsm = 11,8 oz. Além disso, o que o peso areal especifica e não especifica em uma RFQ."
+seoTitle: "Conversor GSM para oz e peso de tecido de fibra de vidro"
+description: "Converta GSM (g/m²) e oz/yd² na hora: 1 oz/yd² = 33,906 g/m², 200 gsm = 5,9 oz, 400 gsm = 11,8 oz. E o que o peso não especifica em uma RFQ."
 slug: "fiberglass-fabric-weight-gsm-oz-conversion-guide"
 date: "2026-07-16"
 dateModified: "2026-10-17"
